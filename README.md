@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **257** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 256 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **261** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 260 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. ✅ Closed issue [#18524](https://github.com/QwenLM/qwen-code/issues/18524) Developer guide still uses npm install for repository-root setup and manual publishing · `11-28 13:21`
-2. ✅ Closed issue [#18536](https://github.com/QwenLM/qwen-code/issues/18536) deflake: packages/core/src/omni/policy/tools/extract-keyframes.test.ts ›… · `11-28 13:12`
-3. ✅ Closed issue [#18508](https://github.com/QwenLM/qwen-code/issues/18508) fix(web-shell): opening Artifacts should show the list, not a restored artifact preview… · `11-28 13:10`
-4. 🟣 Merged PR [#18517](https://github.com/QwenLM/qwen-code/pull/18517) fix(web-shell): open the artifact library on the list, not a preselected preview · `11-28 13:10`
-5. ✅ Closed issue [#18553](https://github.com/QwenLM/qwen-code/issues/18553) fix(web-shell): surface branch sourceWarnings even when the follow-up switch fails or… · `11-28 13:09`
+1. 📝 Opened issue [#18625](https://github.com/QwenLM/qwen-code/issues/18625) Managed schedule listing returns another Workspace's schedules for multibyte identities · `11-29 02:08`
+2. 🔀 Opened PR [#18623](https://github.com/QwenLM/qwen-code/pull/18623) ci: pass proxy env to ECS job containers · `11-29 00:36`
+3. 🟣 Merged PR [#17472](https://github.com/QwenLM/qwen-code/pull/17472) feat(managed-agent): share resident external Workspace across sessions \[16023 B/2\] · `11-29 00:11`
+4. 🔀 Opened PR [#18614](https://github.com/QwenLM/qwen-code/pull/18614) ci: route PR verification to the dedicated runner pool · `11-28 22:58`
+5. 🔀 Opened PR [#18612](https://github.com/QwenLM/qwen-code/pull/18612) feat(managed-agent): support turn-scoped host actions in external Files sessions · `11-28 22:46`
 
 <!--END_SECTION:activity-->
 
