@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **248** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 247 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **253** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 252 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. 🔀 Opened PR [#18642](https://github.com/QwenLM/qwen-code/pull/18642) refactor(managed-agent): move session reads into the existing read delegates · `11-29 14:29`
-2. 🔀 Opened PR [#18641](https://github.com/QwenLM/qwen-code/pull/18641) fix(managed-agent): stabilize recovery views for active turns · `11-29 14:27`
-3. 🟣 Merged PR [#18612](https://github.com/QwenLM/qwen-code/pull/18612) feat(managed-agent): support turn-scoped host actions in external Files sessions · `11-29 14:00`
-4. 🔀 Opened PR [#18640](https://github.com/QwenLM/qwen-code/pull/18640) fix(managed-agent): match schedule workspace identities exactly · `11-29 13:06`
-5. 📝 Opened issue [#18625](https://github.com/QwenLM/qwen-code/issues/18625) Managed schedule listing returns another Workspace's schedules for multibyte identities · `11-29 02:08`
+1. 🔀 Opened PR [#18679](https://github.com/QwenLM/qwen-code/pull/18679) fix(ci): preserve Runtime identity in long-answer failover · `11-29 22:25`
+2. 🔀 Opened PR [#18672](https://github.com/QwenLM/qwen-code/pull/18672) fix(web-shell): keep draft tags across a shell-mode history round trip · `11-29 21:11`
+3. ✅ Closed issue [#18658](https://github.com/QwenLM/qwen-code/issues/18658) \<apk\> · `11-29 20:19`
+4. 🟣 Merged PR [#18655](https://github.com/QwenLM/qwen-code/pull/18655) test(web-shell): pin long-press threshold survival and sheet handoff overlay · `11-29 20:01`
+5. ✅ Closed issue [#18625](https://github.com/QwenLM/qwen-code/issues/18625) Managed schedule listing returns another Workspace's schedules for multibyte identities · `11-29 19:59`
 
 <!--END_SECTION:activity-->
 
