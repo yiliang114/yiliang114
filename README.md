@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **261** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 260 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **248** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 247 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. 📝 Opened issue [#18625](https://github.com/QwenLM/qwen-code/issues/18625) Managed schedule listing returns another Workspace's schedules for multibyte identities · `11-29 02:08`
-2. 🔀 Opened PR [#18623](https://github.com/QwenLM/qwen-code/pull/18623) ci: pass proxy env to ECS job containers · `11-29 00:36`
-3. 🟣 Merged PR [#17472](https://github.com/QwenLM/qwen-code/pull/17472) feat(managed-agent): share resident external Workspace across sessions \[16023 B/2\] · `11-29 00:11`
-4. 🔀 Opened PR [#18614](https://github.com/QwenLM/qwen-code/pull/18614) ci: route PR verification to the dedicated runner pool · `11-28 22:58`
-5. 🔀 Opened PR [#18612](https://github.com/QwenLM/qwen-code/pull/18612) feat(managed-agent): support turn-scoped host actions in external Files sessions · `11-28 22:46`
+1. 🔀 Opened PR [#18642](https://github.com/QwenLM/qwen-code/pull/18642) refactor(managed-agent): move session reads into the existing read delegates · `11-29 14:29`
+2. 🔀 Opened PR [#18641](https://github.com/QwenLM/qwen-code/pull/18641) fix(managed-agent): stabilize recovery views for active turns · `11-29 14:27`
+3. 🟣 Merged PR [#18612](https://github.com/QwenLM/qwen-code/pull/18612) feat(managed-agent): support turn-scoped host actions in external Files sessions · `11-29 14:00`
+4. 🔀 Opened PR [#18640](https://github.com/QwenLM/qwen-code/pull/18640) fix(managed-agent): match schedule workspace identities exactly · `11-29 13:06`
+5. 📝 Opened issue [#18625](https://github.com/QwenLM/qwen-code/issues/18625) Managed schedule listing returns another Workspace's schedules for multibyte identities · `11-29 02:08`
 
 <!--END_SECTION:activity-->
 
