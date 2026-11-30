@@ -8,7 +8,7 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **253** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 252 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **240** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 239 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
 1. 🔀 Opened PR [#18679](https://github.com/QwenLM/qwen-code/pull/18679) fix(ci): preserve Runtime identity in long-answer failover · `11-29 22:25`
 2. 🔀 Opened PR [#18672](https://github.com/QwenLM/qwen-code/pull/18672) fix(web-shell): keep draft tags across a shell-mode history round trip · `11-29 21:11`
