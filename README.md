@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **240** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 239 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **237** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 236 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. 🔀 Opened PR [#18679](https://github.com/QwenLM/qwen-code/pull/18679) fix(ci): preserve Runtime identity in long-answer failover · `11-29 22:25`
-2. 🔀 Opened PR [#18672](https://github.com/QwenLM/qwen-code/pull/18672) fix(web-shell): keep draft tags across a shell-mode history round trip · `11-29 21:11`
-3. ✅ Closed issue [#18658](https://github.com/QwenLM/qwen-code/issues/18658) \<apk\> · `11-29 20:19`
-4. 🟣 Merged PR [#18655](https://github.com/QwenLM/qwen-code/pull/18655) test(web-shell): pin long-press threshold survival and sheet handoff overlay · `11-29 20:01`
-5. ✅ Closed issue [#18625](https://github.com/QwenLM/qwen-code/issues/18625) Managed schedule listing returns another Workspace's schedules for multibyte identities · `11-29 19:59`
+1. 📝 Opened issue [#18800](https://github.com/QwenLM/qwen-code/issues/18800) test(managed-agent): pin the external extension lane's positive paths and worker surface · `12-01 05:39`
+2. 🔀 Opened PR [#18792](https://github.com/QwenLM/qwen-code/pull/18792) test(ci): pin the verify-pr-assets publish call that turned main red (#18778 regression) · `12-01 02:51`
+3. 🔀 Opened PR [#18787](https://github.com/QwenLM/qwen-code/pull/18787) ci(precheck): unbreak fork PR precheck — cone-mode sparse checkout (#18750 regression) · `12-01 01:43`
+4. 🔀 Opened PR [#18786](https://github.com/QwenLM/qwen-code/pull/18786) feat(web-shell): list Agent Collaboration runs in the composer chip · `12-01 01:29`
+5. 🔀 Opened PR [#18785](https://github.com/QwenLM/qwen-code/pull/18785) test(ci): share the zombie-aware reap probe and pin it (#18750 follow-up) · `12-01 01:26`
 
 <!--END_SECTION:activity-->
 
