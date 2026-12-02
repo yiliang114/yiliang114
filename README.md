@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **237** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 236 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **249** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 248 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. 📝 Opened issue [#18800](https://github.com/QwenLM/qwen-code/issues/18800) test(managed-agent): pin the external extension lane's positive paths and worker surface · `12-01 05:39`
-2. 🔀 Opened PR [#18792](https://github.com/QwenLM/qwen-code/pull/18792) test(ci): pin the verify-pr-assets publish call that turned main red (#18778 regression) · `12-01 02:51`
-3. 🔀 Opened PR [#18787](https://github.com/QwenLM/qwen-code/pull/18787) ci(precheck): unbreak fork PR precheck — cone-mode sparse checkout (#18750 regression) · `12-01 01:43`
-4. 🔀 Opened PR [#18786](https://github.com/QwenLM/qwen-code/pull/18786) feat(web-shell): list Agent Collaboration runs in the composer chip · `12-01 01:29`
-5. 🔀 Opened PR [#18785](https://github.com/QwenLM/qwen-code/pull/18785) test(ci): share the zombie-aware reap probe and pin it (#18750 follow-up) · `12-01 01:26`
+1. ✅ Closed issue [#18899](https://github.com/QwenLM/qwen-code/issues/18899) deflake: packages/cli/src/serve/managed-runtime-ledger.test.ts › Managed Runtime ledger… · `12-02 05:53`
+2. ✅ Closed issue [#18892](https://github.com/QwenLM/qwen-code/issues/18892) build(web-templates): export document renderer overruns its byte cap on main CI · `12-02 02:30`
+3. 🔀 Opened PR [#18900](https://github.com/QwenLM/qwen-code/pull/18900) fix(managed-agent): fit composite tool execution keys in the ledger · `12-02 01:26`
+4. 🔀 Opened PR [#18898](https://github.com/QwenLM/qwen-code/pull/18898) fix(managed-agent): reconcile settled command relay rows · `12-02 01:23`
+5. 🔀 Opened PR [#18897](https://github.com/QwenLM/qwen-code/pull/18897) fix(managed-agent): handle SSE completion after servlet shutdown · `12-02 01:02`
 
 <!--END_SECTION:activity-->
 
