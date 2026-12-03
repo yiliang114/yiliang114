@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **249** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 248 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **257** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 253 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. ✅ Closed issue [#18899](https://github.com/QwenLM/qwen-code/issues/18899) deflake: packages/cli/src/serve/managed-runtime-ledger.test.ts › Managed Runtime ledger… · `12-02 05:53`
-2. ✅ Closed issue [#18892](https://github.com/QwenLM/qwen-code/issues/18892) build(web-templates): export document renderer overruns its byte cap on main CI · `12-02 02:30`
-3. 🔀 Opened PR [#18900](https://github.com/QwenLM/qwen-code/pull/18900) fix(managed-agent): fit composite tool execution keys in the ledger · `12-02 01:26`
-4. 🔀 Opened PR [#18898](https://github.com/QwenLM/qwen-code/pull/18898) fix(managed-agent): reconcile settled command relay rows · `12-02 01:23`
-5. 🔀 Opened PR [#18897](https://github.com/QwenLM/qwen-code/pull/18897) fix(managed-agent): handle SSE completion after servlet shutdown · `12-02 01:02`
+1. 🟣 Merged PR [#18968](https://github.com/QwenLM/qwen-code/pull/18968) fix(ci): unblock the Managed MySQL gate after the unit-test repair · `12-03 14:18`
+2. 🟣 Merged PR [#19015](https://github.com/QwenLM/qwen-code/pull/19015) fix(build): re-baseline the document export budget to the merged tree · `12-03 12:13`
+3. 🟣 Merged PR [#18623](https://github.com/QwenLM/qwen-code/pull/18623) ci: pass proxy env to ECS job containers · `12-03 11:11`
+4. 🟣 Merged PR [#18932](https://github.com/QwenLM/qwen-code/pull/18932) fix(web-shell): stop offering retry for a too-large transcript preview · `12-03 10:40`
+5. ✅ Closed issue [#17232](https://github.com/QwenLM/qwen-code/issues/17232) Deferred review findings from PR #17205: consolidate the document-export budget pin… · `12-03 10:22`
 
 <!--END_SECTION:activity-->
 
