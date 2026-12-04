@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **257** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 253 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **260** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 256 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. 🟣 Merged PR [#18968](https://github.com/QwenLM/qwen-code/pull/18968) fix(ci): unblock the Managed MySQL gate after the unit-test repair · `12-03 14:18`
-2. 🟣 Merged PR [#19015](https://github.com/QwenLM/qwen-code/pull/19015) fix(build): re-baseline the document export budget to the merged tree · `12-03 12:13`
-3. 🟣 Merged PR [#18623](https://github.com/QwenLM/qwen-code/pull/18623) ci: pass proxy env to ECS job containers · `12-03 11:11`
-4. 🟣 Merged PR [#18932](https://github.com/QwenLM/qwen-code/pull/18932) fix(web-shell): stop offering retry for a too-large transcript preview · `12-03 10:40`
-5. ✅ Closed issue [#17232](https://github.com/QwenLM/qwen-code/issues/17232) Deferred review findings from PR #17205: consolidate the document-export budget pin… · `12-03 10:22`
+1. 📝 Opened issue [#19161](https://github.com/QwenLM/qwen-code/issues/19161) ci: follow-up tightening for PR #19091 workflow concurrency and landlock path assertions · `12-04 15:33`
+2. 📝 Opened issue [#19160](https://github.com/QwenLM/qwen-code/issues/19160) ci(review): follow-ups for fork review credential isolation (#18470) · `12-04 15:32`
+3. 📝 Opened issue [#19159](https://github.com/QwenLM/qwen-code/issues/19159) perf(ci): Lint & Static follow-ups from #18991 (helper tests, Prettier/oxfmt… · `12-04 15:32`
+4. ✅ Closed issue [#18569](https://github.com/QwenLM/qwen-code/issues/18569) Release Failed for v0.28.7-nightly.20261127.cc652838 on 2026-11-27 · `12-04 15:12`
+5. 🔀 Opened PR [#19154](https://github.com/QwenLM/qwen-code/pull/19154) ci: restore PR lifecycle automation under the Actions event policy · `12-04 14:13`
 
 <!--END_SECTION:activity-->
 
