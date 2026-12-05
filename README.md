@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **265** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 261 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **257** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 253 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. 🔀 Opened PR [#19204](https://github.com/QwenLM/qwen-code/pull/19204) fix(managed-agent-server): register HarnessRules in verification test contexts · `12-05 03:36`
-2. 📝 Opened issue [#19192](https://github.com/QwenLM/qwen-code/issues/19192) WebShell marks a shell tool as failed when approval resolves before the tool result · `12-05 00:51`
-3. ✅ Closed issue [#19131](https://github.com/QwenLM/qwen-code/issues/19131) ci: every pull\_request\_target workflow fails at startup repo-wide, blocking all… · `12-05 00:42`
-4. 🔀 Opened PR [#19189](https://github.com/QwenLM/qwen-code/pull/19189) docs(e2e): move hosted shell guide out of root · `12-05 00:21`
-5. ✅ Closed issue [#19151](https://github.com/QwenLM/qwen-code/issues/19151) ECS runner fleet is stale: the qwen update failed · `12-05 00:09`
+1. 🟣 Merged PR [#19219](https://github.com/QwenLM/qwen-code/pull/19219) test(managed-agent): wait for release in all parked handoff fixtures · `12-05 14:42`
+2. 🔀 Opened PR [#19223](https://github.com/QwenLM/qwen-code/pull/19223) fix(ci): drop the ecs-update-hz-15 leg no runner can pick up · `12-05 13:35`
+3. 🔀 Opened PR [#19220](https://github.com/QwenLM/qwen-code/pull/19220) fix(ci): make the shellcheck lane gate on findings and clear the backlog · `12-05 12:49`
+4. 🟣 Merged PR [#19212](https://github.com/QwenLM/qwen-code/pull/19212) test(managed-agent): stabilize parked handoff and journal restore gates · `12-05 12:16`
+5. 🔀 Opened PR [#19215](https://github.com/QwenLM/qwen-code/pull/19215) fix(cli): back off worktree retention retries after capture failures · `12-05 11:49`
 
 <!--END_SECTION:activity-->
 
