@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **257** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 253 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **262** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 258 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. 🟣 Merged PR [#19219](https://github.com/QwenLM/qwen-code/pull/19219) test(managed-agent): wait for release in all parked handoff fixtures · `12-05 14:42`
-2. 🔀 Opened PR [#19223](https://github.com/QwenLM/qwen-code/pull/19223) fix(ci): drop the ecs-update-hz-15 leg no runner can pick up · `12-05 13:35`
-3. 🔀 Opened PR [#19220](https://github.com/QwenLM/qwen-code/pull/19220) fix(ci): make the shellcheck lane gate on findings and clear the backlog · `12-05 12:49`
-4. 🟣 Merged PR [#19212](https://github.com/QwenLM/qwen-code/pull/19212) test(managed-agent): stabilize parked handoff and journal restore gates · `12-05 12:16`
-5. 🔀 Opened PR [#19215](https://github.com/QwenLM/qwen-code/pull/19215) fix(cli): back off worktree retention retries after capture failures · `12-05 11:49`
+1. 🔀 Opened PR [#19249](https://github.com/QwenLM/qwen-code/pull/19249) feat(managed-agent): delegate to pinned workspace experts and recover their original turns · `12-05 23:04`
+2. 🔀 Opened PR [#19248](https://github.com/QwenLM/qwen-code/pull/19248) fix(hosted): settle a lost tool batch with durable per-call evidence · `12-05 22:54`
+3. 🔀 Opened PR [#19247](https://github.com/QwenLM/qwen-code/pull/19247) fix(managed-agent): bound transient harness load waits to the original readiness window · `12-05 22:50`
+4. 🔀 Opened PR [#19246](https://github.com/QwenLM/qwen-code/pull/19246) test(runtime-broker): recover the original binding after create timeout · `12-05 22:50`
+5. 🔀 Opened PR [#19245](https://github.com/QwenLM/qwen-code/pull/19245) feat(web-shell): show session hooks in the managed sidebar · `12-05 22:50`
 
 <!--END_SECTION:activity-->
 
