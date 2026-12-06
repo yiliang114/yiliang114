@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **262** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 258 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **264** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 260 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
 
-1. ✅ Closed issue [#17408](https://github.com/QwenLM/qwen-code/issues/17408) \[managed-agent\] ChildResultRelay spins in binding forever when bound sessions use… · `12-06 14:19`
-2. ✅ Closed issue [#17247](https://github.com/QwenLM/qwen-code/issues/17247) managed-agent: public child-agent delegation is refused on external-workspace profiles… · `12-06 14:19`
-3. ✅ Closed issue [#17542](https://github.com/QwenLM/qwen-code/issues/17542) fix(managed-agent): settle an in-flight turn when its runtime is terminated externally · `12-06 14:19`
-4. ✅ Closed issue [#14070](https://github.com/QwenLM/qwen-code/issues/14070) fix(managed-agent): concurrent takeover loads of one Session (message relay +… · `12-06 14:19`
-5. ✅ Closed issue [#17523](https://github.com/QwenLM/qwen-code/issues/17523) managed-agent: pre-admission load refusals still consume the ordinary retry budget · `12-06 14:19`
+1. 📝 Opened issue [#19330](https://github.com/QwenLM/qwen-code/issues/19330) fix(vscode): probe the companion's Node in the spawn cwd so version-manager shims can't… · `12-07 03:24`
+2. 📝 Opened issue [#19329](https://github.com/QwenLM/qwen-code/issues/19329) fix(vscode): bound the companion Node resolver's total probe time on the extension-host… · `12-07 03:24`
+3. 🟣 Merged PR [#19294](https://github.com/QwenLM/qwen-code/pull/19294) perf(ci): persist Prettier cache under runner-local XDG\_CACHE\_HOME · `12-07 00:30`
+4. 🟣 Merged PR [#19306](https://github.com/QwenLM/qwen-code/pull/19306) fix(cli): restore the hosted tool turn file-size limit · `12-07 00:24`
+5. 📝 Opened issue [#19312](https://github.com/QwenLM/qwen-code/issues/19312) Desktop auto-update stuck at 0.28.4: OSS mirror sync failing with 403 InvalidAccessKeyId · `12-07 00:20`
 
 <!--END_SECTION:activity-->
 
