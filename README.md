@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **264** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 260 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3 · [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 1
+> 🟣 **259** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 256 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
 
-1. 📝 Opened issue [#19330](https://github.com/QwenLM/qwen-code/issues/19330) fix(vscode): probe the companion's Node in the spawn cwd so version-manager shims can't… · `12-07 03:24`
-2. 📝 Opened issue [#19329](https://github.com/QwenLM/qwen-code/issues/19329) fix(vscode): bound the companion Node resolver's total probe time on the extension-host… · `12-07 03:24`
-3. 🟣 Merged PR [#19294](https://github.com/QwenLM/qwen-code/pull/19294) perf(ci): persist Prettier cache under runner-local XDG\_CACHE\_HOME · `12-07 00:30`
-4. 🟣 Merged PR [#19306](https://github.com/QwenLM/qwen-code/pull/19306) fix(cli): restore the hosted tool turn file-size limit · `12-07 00:24`
-5. 📝 Opened issue [#19312](https://github.com/QwenLM/qwen-code/issues/19312) Desktop auto-update stuck at 0.28.4: OSS mirror sync failing with 403 InvalidAccessKeyId · `12-07 00:20`
+1. 🔀 Opened PR [#19376](https://github.com/QwenLM/qwen-code/pull/19376) ci(release): authenticate Aliyun OSS release syncs via OIDC · `12-07 15:09`
+2. 🔀 Opened PR [#19371](https://github.com/QwenLM/qwen-code/pull/19371) feat(vscode): localize the companion manifest entry points · `12-07 13:51`
+3. 🔀 Opened PR [#19370](https://github.com/QwenLM/qwen-code/pull/19370) fix(web-shell): keep manual tool toggles and guard host file opens · `12-07 13:48`
+4. 🔀 Opened PR [#19366](https://github.com/QwenLM/qwen-code/pull/19366) fix(managed-agent): preserve large Hosted Hook inputs across durable recovery · `12-07 13:16`
+5. 📝 Opened issue [#19363](https://github.com/QwenLM/qwen-code/issues/19363) \[managed-agent\] Loading a large Skill stops the turn at the Hosted Hook 60 KiB resource… · `12-07 11:51`
 
 <!--END_SECTION:activity-->
 
