@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **255** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 252 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
+> 🟣 **266** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 263 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
 
-1. ✅ Closed issue [#19438](https://github.com/QwenLM/qwen-code/issues/19438) test(serve): pin raw-byte offset accounting on invalid UTF-8 in posted-comment attribution · `12-08 09:07`
-2. 📝 Opened issue [#19431](https://github.com/QwenLM/qwen-code/issues/19431) Managed Agent turn stalls while renewing its lease after a shell publication closes as… · `12-08 02:24`
-3. 🔀 Opened PR [#19432](https://github.com/QwenLM/qwen-code/pull/19432) ci(vscode): retry the companion release install past registry transients · `12-08 01:28`
-4. 📝 Opened issue [#19412](https://github.com/QwenLM/qwen-code/issues/19412) Support per-server includeTools in Managed Agent MCP extensions · `12-08 00:26`
-5. 📝 Opened issue [#19420](https://github.com/QwenLM/qwen-code/issues/19420) feat(managed-agent): Allow users to require approval on an idle suspended session · `12-08 00:16`
+1. ✅ Closed issue [#8760](https://github.com/QwenLM/qwen-code/issues/8760) test(daemon): follow up Skill batch toggle contract coverage · `12-09 01:49`
+2. ✅ Closed issue [#19375](https://github.com/QwenLM/qwen-code/issues/19375) deflake: packages/web-shell/client/e2e/web-shell.session-list.mobile.spec.ts › Recent… · `12-09 01:44`
+3. ✅ Closed issue [#8609](https://github.com/QwenLM/qwen-code/issues/8609) test(cli): harden inline image stream ordering and cap lifecycle coverage · `12-09 01:01`
+4. 🔀 Opened PR [#19568](https://github.com/QwenLM/qwen-code/pull/19568) chore(release): stop shipping export renderer in npm tarball · `12-09 00:58`
+5. 🔀 Opened PR [#19561](https://github.com/QwenLM/qwen-code/pull/19561) fix(desktop): publish deb updater targets so .deb installs can auto-update · `12-09 00:31`
 
 <!--END_SECTION:activity-->
 
