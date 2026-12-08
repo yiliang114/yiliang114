@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **259** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 256 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
+> 🟣 **255** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 252 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
 
-1. 🔀 Opened PR [#19376](https://github.com/QwenLM/qwen-code/pull/19376) ci(release): authenticate Aliyun OSS release syncs via OIDC · `12-07 15:09`
-2. 🔀 Opened PR [#19371](https://github.com/QwenLM/qwen-code/pull/19371) feat(vscode): localize the companion manifest entry points · `12-07 13:51`
-3. 🔀 Opened PR [#19370](https://github.com/QwenLM/qwen-code/pull/19370) fix(web-shell): keep manual tool toggles and guard host file opens · `12-07 13:48`
-4. 🔀 Opened PR [#19366](https://github.com/QwenLM/qwen-code/pull/19366) fix(managed-agent): preserve large Hosted Hook inputs across durable recovery · `12-07 13:16`
-5. 📝 Opened issue [#19363](https://github.com/QwenLM/qwen-code/issues/19363) \[managed-agent\] Loading a large Skill stops the turn at the Hosted Hook 60 KiB resource… · `12-07 11:51`
+1. ✅ Closed issue [#19438](https://github.com/QwenLM/qwen-code/issues/19438) test(serve): pin raw-byte offset accounting on invalid UTF-8 in posted-comment attribution · `12-08 09:07`
+2. 📝 Opened issue [#19431](https://github.com/QwenLM/qwen-code/issues/19431) Managed Agent turn stalls while renewing its lease after a shell publication closes as… · `12-08 02:24`
+3. 🔀 Opened PR [#19432](https://github.com/QwenLM/qwen-code/pull/19432) ci(vscode): retry the companion release install past registry transients · `12-08 01:28`
+4. 📝 Opened issue [#19412](https://github.com/QwenLM/qwen-code/issues/19412) Support per-server includeTools in Managed Agent MCP extensions · `12-08 00:26`
+5. 📝 Opened issue [#19420](https://github.com/QwenLM/qwen-code/issues/19420) feat(managed-agent): Allow users to require approval on an idle suspended session · `12-08 00:16`
 
 <!--END_SECTION:activity-->
 
