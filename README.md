@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **279** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 276 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
+> 🟣 **286** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 283 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
 
-1. ✅ Closed issue [#19828](https://github.com/QwenLM/qwen-code/issues/19828) perf(cli,mcp): share one pooled bundled generated-ui server across worktree sessions · `12-10 21:43`
-2. 🟣 Merged PR [#19837](https://github.com/QwenLM/qwen-code/pull/19837) fix(security): harden IDE discovery, workspace config isolation, and proxy diagnostics · `12-10 20:58`
-3. ✅ Closed issue [#19793](https://github.com/QwenLM/qwen-code/issues/19793) bug(web-shell): the Workflow mode switch can stay "Syncing" after going back to a… · `12-10 20:53`
-4. 🟣 Merged PR [#19854](https://github.com/QwenLM/qwen-code/pull/19854) test(managed-agent): read the FG9d cancel route time from the daemon log · `12-10 20:31`
-5. 🟣 Merged PR [#19833](https://github.com/QwenLM/qwen-code/pull/19833) chore(cli): extract session request-body parsers to restore TS file-size ratchet · `12-10 19:07`
+1. 📝 Opened issue [#19968](https://github.com/QwenLM/qwen-code/issues/19968) serve(session): clarify loop-wakeup active-work hold semantics for relocation, idle… · `12-11 16:45`
+2. 🟣 Merged PR [#19947](https://github.com/QwenLM/qwen-code/pull/19947) feat(web-shell): expose backendCapabilities and usage\_update sync for custom session… · `12-11 16:34`
+3. 🔀 Opened PR [#19966](https://github.com/QwenLM/qwen-code/pull/19966) fix(core): wire per-agent mcpServers for in-process teammates · `12-11 16:28`
+4. ✅ Closed issue [#16683](https://github.com/QwenLM/qwen-code/issues/16683) Qwen code desktop 0.27 fails on intel x64 Mac · `12-11 16:27`
+5. 🟣 Merged PR [#19951](https://github.com/QwenLM/qwen-code/pull/19951) fix(desktop): add unsigned-executable-memory entitlement for bundled macOS Node.js · `12-11 16:27`
 
 <!--END_SECTION:activity-->
 
