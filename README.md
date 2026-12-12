@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **288** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 285 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
+> 🟣 **322** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 316 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
 
-1. ✅ Closed issue [#19915](https://github.com/QwenLM/qwen-code/issues/19915) Release Failed for v0.29.8-nightly.20261210.7bdee4b1 on 2026-12-10 · `12-12 13:27`
-2. 🔀 Opened PR [#20081](https://github.com/QwenLM/qwen-code/pull/20081) fix(web-shell): keep the workspace picker beside the scope tabs in mobile settings · `12-12 13:27`
-3. ✅ Closed issue [#20064](https://github.com/QwenLM/qwen-code/issues/20064) Release Failed for v0.29.9-nightly.20261211.2252cd31 on 2026-12-11 · `12-12 13:27`
-4. ✅ Closed issue [#20060](https://github.com/QwenLM/qwen-code/issues/20060) Release Failed for v0.29.10 on 2026-12-11 · `12-12 13:27`
-5. 🔀 Opened PR [#20079](https://github.com/QwenLM/qwen-code/pull/20079) fix(ci): reject Windows 8.3 temp paths · `12-12 13:17`
+1. 🔀 Opened PR [#20245](https://github.com/QwenLM/qwen-code/pull/20245) test(managed-agent): cover recovery before the first workspace lease · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-13 04:02`
+2. 🔀 Opened PR [#373](https://github.com/QwenLM/qwen-code-docs/pull/373) fix(docs): skip asset-only directories in generated navigation · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) · `12-13 03:51`
+3. 🔀 Opened PR [#20242](https://github.com/QwenLM/qwen-code/pull/20242) fix(core): retain web fetch download paths through compaction and resume · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-13 03:45`
+4. 🔀 Opened PR [#20241](https://github.com/QwenLM/qwen-code/pull/20241) fix(core): keep filesystem root approvals limited to one request · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-13 03:44`
+5. 🔀 Opened PR [#20240](https://github.com/QwenLM/qwen-code/pull/20240) fix(web-shell): fill the fullscreen table viewport and align nightly browser checks · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-13 03:43`
 
 <!--END_SECTION:activity-->
 
