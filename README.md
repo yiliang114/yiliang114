@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **286** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 283 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
+> 🟣 **288** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 285 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 3
 
-1. 📝 Opened issue [#19968](https://github.com/QwenLM/qwen-code/issues/19968) serve(session): clarify loop-wakeup active-work hold semantics for relocation, idle… · `12-11 16:45`
-2. 🟣 Merged PR [#19947](https://github.com/QwenLM/qwen-code/pull/19947) feat(web-shell): expose backendCapabilities and usage\_update sync for custom session… · `12-11 16:34`
-3. 🔀 Opened PR [#19966](https://github.com/QwenLM/qwen-code/pull/19966) fix(core): wire per-agent mcpServers for in-process teammates · `12-11 16:28`
-4. ✅ Closed issue [#16683](https://github.com/QwenLM/qwen-code/issues/16683) Qwen code desktop 0.27 fails on intel x64 Mac · `12-11 16:27`
-5. 🟣 Merged PR [#19951](https://github.com/QwenLM/qwen-code/pull/19951) fix(desktop): add unsigned-executable-memory entitlement for bundled macOS Node.js · `12-11 16:27`
+1. ✅ Closed issue [#19915](https://github.com/QwenLM/qwen-code/issues/19915) Release Failed for v0.29.8-nightly.20261210.7bdee4b1 on 2026-12-10 · `12-12 13:27`
+2. 🔀 Opened PR [#20081](https://github.com/QwenLM/qwen-code/pull/20081) fix(web-shell): keep the workspace picker beside the scope tabs in mobile settings · `12-12 13:27`
+3. ✅ Closed issue [#20064](https://github.com/QwenLM/qwen-code/issues/20064) Release Failed for v0.29.9-nightly.20261211.2252cd31 on 2026-12-11 · `12-12 13:27`
+4. ✅ Closed issue [#20060](https://github.com/QwenLM/qwen-code/issues/20060) Release Failed for v0.29.10 on 2026-12-11 · `12-12 13:27`
+5. 🔀 Opened PR [#20079](https://github.com/QwenLM/qwen-code/pull/20079) fix(ci): reject Windows 8.3 temp paths · `12-12 13:17`
 
 <!--END_SECTION:activity-->
 
