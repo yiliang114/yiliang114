@@ -10,11 +10,11 @@
 
 > 🟣 **322** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 316 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
 
-1. 🔀 Opened PR [#20245](https://github.com/QwenLM/qwen-code/pull/20245) test(managed-agent): cover recovery before the first workspace lease · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-13 04:02`
-2. 🔀 Opened PR [#373](https://github.com/QwenLM/qwen-code-docs/pull/373) fix(docs): skip asset-only directories in generated navigation · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) · `12-13 03:51`
-3. 🔀 Opened PR [#20242](https://github.com/QwenLM/qwen-code/pull/20242) fix(core): retain web fetch download paths through compaction and resume · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-13 03:45`
-4. 🔀 Opened PR [#20241](https://github.com/QwenLM/qwen-code/pull/20241) fix(core): keep filesystem root approvals limited to one request · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-13 03:44`
-5. 🔀 Opened PR [#20240](https://github.com/QwenLM/qwen-code/pull/20240) fix(web-shell): fill the fullscreen table viewport and align nightly browser checks · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-13 03:43`
+1. 🔀 Opened PR [#20341](https://github.com/QwenLM/qwen-code/pull/20341) feat(managed-agent): align approval-mode capabilities and rejection details · `12-13 20:36`
+2. 🔀 Opened PR [#20340](https://github.com/QwenLM/qwen-code/pull/20340) perf(cli,core): slim one-shot headless imports and skip unchanged git-branch probes · `12-13 20:26`
+3. 🔀 Opened PR [#20338](https://github.com/QwenLM/qwen-code/pull/20338) fix(ci): notarize, staple, and verify macOS DMG installers · `12-13 20:21`
+4. 🔀 Opened PR [#20337](https://github.com/QwenLM/qwen-code/pull/20337) feat(web-shell): hide scheduled task sessions until their first run · `12-13 20:18`
+5. 🔀 Opened PR [#20336](https://github.com/QwenLM/qwen-code/pull/20336) feat(web-shell): consume turn-attributed session artifacts and expose data-only host hooks · `12-13 20:17`
 
 <!--END_SECTION:activity-->
 
