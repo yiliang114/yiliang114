@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **322** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 316 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
+> 🟣 **347** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 341 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
 
-1. 🔀 Opened PR [#20341](https://github.com/QwenLM/qwen-code/pull/20341) feat(managed-agent): align approval-mode capabilities and rejection details · `12-13 20:36`
-2. 🔀 Opened PR [#20340](https://github.com/QwenLM/qwen-code/pull/20340) perf(cli,core): slim one-shot headless imports and skip unchanged git-branch probes · `12-13 20:26`
-3. 🔀 Opened PR [#20338](https://github.com/QwenLM/qwen-code/pull/20338) fix(ci): notarize, staple, and verify macOS DMG installers · `12-13 20:21`
-4. 🔀 Opened PR [#20337](https://github.com/QwenLM/qwen-code/pull/20337) feat(web-shell): hide scheduled task sessions until their first run · `12-13 20:18`
-5. 🔀 Opened PR [#20336](https://github.com/QwenLM/qwen-code/pull/20336) feat(web-shell): consume turn-attributed session artifacts and expose data-only host hooks · `12-13 20:17`
+1. 🔀 Opened PR [#20474](https://github.com/QwenLM/qwen-code/pull/20474) perf(cli): migrate lightweight core barrel imports off root entry (wave 2) · `12-14 15:22`
+2. 🔀 Opened PR [#20473](https://github.com/QwenLM/qwen-code/pull/20473) perf(ci): balance web-shell Linux unit shards with weighted sequencer · `12-14 15:22`
+3. 🔀 Opened PR [#20472](https://github.com/QwenLM/qwen-code/pull/20472) fix(web-shell): localize deliverable artifact detail fields · `12-14 15:05`
+4. 🟣 Merged PR [#20355](https://github.com/QwenLM/qwen-code/pull/20355) fix(web-shell): refresh managed host navigation, isolate archive status and remove… · `12-14 14:49`
+5. 🟣 Merged PR [#20361](https://github.com/QwenLM/qwen-code/pull/20361) fix(web-shell): render saved transcript status without daemon providers · `12-14 14:38`
 
 <!--END_SECTION:activity-->
 
