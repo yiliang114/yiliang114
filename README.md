@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **347** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 341 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
+> 🟣 **389** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 383 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
 
-1. 🔀 Opened PR [#20474](https://github.com/QwenLM/qwen-code/pull/20474) perf(cli): migrate lightweight core barrel imports off root entry (wave 2) · `12-14 15:22`
-2. 🔀 Opened PR [#20473](https://github.com/QwenLM/qwen-code/pull/20473) perf(ci): balance web-shell Linux unit shards with weighted sequencer · `12-14 15:22`
-3. 🔀 Opened PR [#20472](https://github.com/QwenLM/qwen-code/pull/20472) fix(web-shell): localize deliverable artifact detail fields · `12-14 15:05`
-4. 🟣 Merged PR [#20355](https://github.com/QwenLM/qwen-code/pull/20355) fix(web-shell): refresh managed host navigation, isolate archive status and remove… · `12-14 14:49`
-5. 🟣 Merged PR [#20361](https://github.com/QwenLM/qwen-code/pull/20361) fix(web-shell): render saved transcript status without daemon providers · `12-14 14:38`
+1. ✅ Closed issue [#20729](https://github.com/QwenLM/qwen-code/issues/20729) Main CI failed: E2E Tests — cli/qwen-serve-routes.test.ts \> … \> advertises all baseline… · `12-15 17:44`
+2. ✅ Closed issue [#13415](https://github.com/QwenLM/qwen-code/issues/13415) Local Qwen3.x models via OpenAI-compatible endpoint are assumed to have a 1M context… · `12-15 17:36`
+3. 🟣 Merged PR [#20585](https://github.com/QwenLM/qwen-code/pull/20585) fix(core): gate commercial 1M Qwen limits by baseUrl and probe local OpenAI-compatible… · `12-15 17:35`
+4. ✅ Closed issue [#20561](https://github.com/QwenLM/qwen-code/issues/20561) ci(security): Batch 0 — remove unused model credentials and freeze single-writer event… · `12-15 17:35`
+5. 🟣 Merged PR [#20568](https://github.com/QwenLM/qwen-code/pull/20568) ci(security): strip unused release model credentials and freeze Batch 0 event contract · `12-15 17:35`
 
 <!--END_SECTION:activity-->
 
