@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **389** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 383 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
+> 🟣 **396** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 390 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
 
-1. ✅ Closed issue [#20729](https://github.com/QwenLM/qwen-code/issues/20729) Main CI failed: E2E Tests — cli/qwen-serve-routes.test.ts \> … \> advertises all baseline… · `12-15 17:44`
-2. ✅ Closed issue [#13415](https://github.com/QwenLM/qwen-code/issues/13415) Local Qwen3.x models via OpenAI-compatible endpoint are assumed to have a 1M context… · `12-15 17:36`
-3. 🟣 Merged PR [#20585](https://github.com/QwenLM/qwen-code/pull/20585) fix(core): gate commercial 1M Qwen limits by baseUrl and probe local OpenAI-compatible… · `12-15 17:35`
-4. ✅ Closed issue [#20561](https://github.com/QwenLM/qwen-code/issues/20561) ci(security): Batch 0 — remove unused model credentials and freeze single-writer event… · `12-15 17:35`
-5. 🟣 Merged PR [#20568](https://github.com/QwenLM/qwen-code/pull/20568) ci(security): strip unused release model credentials and freeze Batch 0 event contract · `12-15 17:35`
+1. 🟣 Merged PR [#20798](https://github.com/QwenLM/qwen-code/pull/20798) ci(release): route export renderer uploads to the dedicated ECS pool when enabled · `12-16 12:58`
+2. 🔀 Opened PR [#20841](https://github.com/QwenLM/qwen-code/pull/20841) fix(web-shell): suppress liveStarting status dot and allow pulse halo overflow · `12-16 11:17`
+3. 🔀 Opened PR [#20839](https://github.com/QwenLM/qwen-code/pull/20839) fix(cli): omit submitted\_prompt when queue or reminder lacks provenance (#20834) · `12-16 10:50`
+4. 🔀 Opened PR [#20838](https://github.com/QwenLM/qwen-code/pull/20838) fix(review): resolve fork-draft anchors and recover 422 via re-compose · `12-16 10:31`
+5. ✅ Closed issue [#19303](https://github.com/QwenLM/qwen-code/issues/19303) desktop: sign Linux RPM packages with an official release signing key · `12-16 10:16`
 
 <!--END_SECTION:activity-->
 
