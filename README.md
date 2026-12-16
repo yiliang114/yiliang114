@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **417** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 411 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
+> 🟣 **418** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 412 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
 
-1. ✅ Closed issue [#20807](https://github.com/QwenLM/qwen-code/issues/20807) Background task notification XML leaks into streamed assistant text after ordinary prose · `12-17 00:38`
-2. 🟣 Merged PR [#20818](https://github.com/QwenLM/qwen-code/pull/20818) fix(core): filter leaked task-notification XML from streamed assistant text · `12-17 00:38`
-3. ✅ Closed issue [#20892](https://github.com/QwenLM/qwen-code/issues/20892) Follow-ups deferred from #20641: archive ledger compaction concurrency, ACP archivedAt… · `12-17 00:23`
-4. 🟣 Merged PR [#20938](https://github.com/QwenLM/qwen-code/pull/20938) fix(core,cli,web-shell): harden archive ledger compaction, forward ACP archivedAt, and… · `12-17 00:23`
-5. 🟣 Merged PR [#20928](https://github.com/QwenLM/qwen-code/pull/20928) fix(web-shell): honor prefers-reduced-motion and open /bug via desktop opener · `12-16 21:53`
+1. 🔀 Opened PR [#20979](https://github.com/QwenLM/qwen-code/pull/20979) fix(ci): pull digest-pinned Linux audio prebuild image via mirrors with retry · `12-17 05:57`
+2. ✅ Closed issue [#16782](https://github.com/QwenLM/qwen-code/issues/16782) chore(core): remove the deprecated session-commit registry now that the amend guard no… · `12-17 05:51`
+3. 🟣 Merged PR [#20973](https://github.com/QwenLM/qwen-code/pull/20973) chore(core)!: remove deprecated session-commit registry exports and wiring · `12-17 05:51`
+4. 🔀 Opened PR [#20976](https://github.com/QwenLM/qwen-code/pull/20976) fix(web-shell): tokenize declaration imports in publish artifact verifier · `12-17 03:08`
+5. 🔀 Opened PR [#20974](https://github.com/QwenLM/qwen-code/pull/20974) fix(extensions): address multi-version store CLI, localization, test, and doc follow-ups · `12-17 02:06`
 
 <!--END_SECTION:activity-->
 
