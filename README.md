@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **396** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 390 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
+> 🟣 **417** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 411 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
 
-1. 🟣 Merged PR [#20798](https://github.com/QwenLM/qwen-code/pull/20798) ci(release): route export renderer uploads to the dedicated ECS pool when enabled · `12-16 12:58`
-2. 🔀 Opened PR [#20841](https://github.com/QwenLM/qwen-code/pull/20841) fix(web-shell): suppress liveStarting status dot and allow pulse halo overflow · `12-16 11:17`
-3. 🔀 Opened PR [#20839](https://github.com/QwenLM/qwen-code/pull/20839) fix(cli): omit submitted\_prompt when queue or reminder lacks provenance (#20834) · `12-16 10:50`
-4. 🔀 Opened PR [#20838](https://github.com/QwenLM/qwen-code/pull/20838) fix(review): resolve fork-draft anchors and recover 422 via re-compose · `12-16 10:31`
-5. ✅ Closed issue [#19303](https://github.com/QwenLM/qwen-code/issues/19303) desktop: sign Linux RPM packages with an official release signing key · `12-16 10:16`
+1. ✅ Closed issue [#20807](https://github.com/QwenLM/qwen-code/issues/20807) Background task notification XML leaks into streamed assistant text after ordinary prose · `12-17 00:38`
+2. 🟣 Merged PR [#20818](https://github.com/QwenLM/qwen-code/pull/20818) fix(core): filter leaked task-notification XML from streamed assistant text · `12-17 00:38`
+3. ✅ Closed issue [#20892](https://github.com/QwenLM/qwen-code/issues/20892) Follow-ups deferred from #20641: archive ledger compaction concurrency, ACP archivedAt… · `12-17 00:23`
+4. 🟣 Merged PR [#20938](https://github.com/QwenLM/qwen-code/pull/20938) fix(core,cli,web-shell): harden archive ledger compaction, forward ACP archivedAt, and… · `12-17 00:23`
+5. 🟣 Merged PR [#20928](https://github.com/QwenLM/qwen-code/pull/20928) fix(web-shell): honor prefers-reduced-motion and open /bug via desktop opener · `12-16 21:53`
 
 <!--END_SECTION:activity-->
 
