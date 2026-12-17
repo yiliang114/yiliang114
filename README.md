@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **418** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 412 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
+> 🟣 **423** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 417 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
 
-1. 🔀 Opened PR [#20979](https://github.com/QwenLM/qwen-code/pull/20979) fix(ci): pull digest-pinned Linux audio prebuild image via mirrors with retry · `12-17 05:57`
-2. ✅ Closed issue [#16782](https://github.com/QwenLM/qwen-code/issues/16782) chore(core): remove the deprecated session-commit registry now that the amend guard no… · `12-17 05:51`
-3. 🟣 Merged PR [#20973](https://github.com/QwenLM/qwen-code/pull/20973) chore(core)!: remove deprecated session-commit registry exports and wiring · `12-17 05:51`
-4. 🔀 Opened PR [#20976](https://github.com/QwenLM/qwen-code/pull/20976) fix(web-shell): tokenize declaration imports in publish artifact verifier · `12-17 03:08`
-5. 🔀 Opened PR [#20974](https://github.com/QwenLM/qwen-code/pull/20974) fix(extensions): address multi-version store CLI, localization, test, and doc follow-ups · `12-17 02:06`
+1. ✅ Closed issue [#20978](https://github.com/QwenLM/qwen-code/issues/20978) Release Failed for v0.30.3-nightly.20261216.7ee86c37 on 2026-12-16 · `12-17 13:09`
+2. 🟣 Merged PR [#20979](https://github.com/QwenLM/qwen-code/pull/20979) fix(ci): pull digest-pinned Linux audio prebuild image via mirrors with retry · `12-17 13:09`
+3. 🟣 Merged PR [#21004](https://github.com/QwenLM/qwen-code/pull/21004) refactor(serve): inject host version and self-update via ServeHost · `12-17 12:55`
+4. 🔀 Opened PR [#21032](https://github.com/QwenLM/qwen-code/pull/21032) feat(ide): allow loopback HTTP IDE diff-review in sandboxed terminal sessions · `12-17 12:13`
+5. 🔀 Opened PR [#21031](https://github.com/QwenLM/qwen-code/pull/21031) fix(ci): bound Prettier parallel workers to cgroup-aware CPU count · `12-17 12:03`
 
 <!--END_SECTION:activity-->
 
