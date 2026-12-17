@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **433** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 425 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **437** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 429 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. 🔀 Opened PR [#21112](https://github.com/QwenLM/qwen-code/pull/21112) test(serve): extract the shared server fixture for domain suites · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-17 19:10`
-2. 🔀 Opened PR [#21105](https://github.com/QwenLM/qwen-code/pull/21105) ci: switch hosted Node and Fedora pulls to GHCR and drop weekly sync · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-17 18:35`
-3. ✅ Closed issue [#340](https://github.com/QwenLM/qwen-code-docs/issues/340) Daily translation sync is failing · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) · `12-17 18:21`
-4. 📝 Opened issue [#21095](https://github.com/QwenLM/qwen-code/issues/21095) ci: switch remaining hosted base-image consumers to GHCR mirror (Phase 2 of #21048) · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-17 18:20`
-5. ✅ Closed issue [#21078](https://github.com/QwenLM/qwen-code/issues/21078) feat(web-shell): unify sidebar attention and background status colors as theme tokens · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-17 18:16`
+1. 🔀 Opened PR [#21167](https://github.com/QwenLM/qwen-code/pull/21167) fix(desktop): accept GHCR mirror containers in release checks · `12-18 01:34`
+2. ✅ Closed issue [#21135](https://github.com/QwenLM/qwen-code/issues/21135) Web Shell: compact mode hides a turn’s artifact card when history starts mid-turn · `12-18 00:53`
+3. 🟣 Merged PR [#21142](https://github.com/QwenLM/qwen-code/pull/21142) fix(web-shell): keep artifact cards when compact history starts mid-turn · `12-18 00:53`
+4. ✅ Closed issue [#21137](https://github.com/QwenLM/qwen-code/issues/21137) Ecosystem listing proposal: Memory Cloud — cloud memory shared between Qwen Code and… · `12-18 00:52`
+5. ✅ Closed issue [#21085](https://github.com/QwenLM/qwen-code/issues/21085) tracking(serve): split packages/cli/src/serve/server.test.ts into domain-scoped suites · `12-17 23:46`
 
 <!--END_SECTION:activity-->
 
