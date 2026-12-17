@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **423** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 417 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 6
+> 🟣 **433** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 425 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. ✅ Closed issue [#20978](https://github.com/QwenLM/qwen-code/issues/20978) Release Failed for v0.30.3-nightly.20261216.7ee86c37 on 2026-12-16 · `12-17 13:09`
-2. 🟣 Merged PR [#20979](https://github.com/QwenLM/qwen-code/pull/20979) fix(ci): pull digest-pinned Linux audio prebuild image via mirrors with retry · `12-17 13:09`
-3. 🟣 Merged PR [#21004](https://github.com/QwenLM/qwen-code/pull/21004) refactor(serve): inject host version and self-update via ServeHost · `12-17 12:55`
-4. 🔀 Opened PR [#21032](https://github.com/QwenLM/qwen-code/pull/21032) feat(ide): allow loopback HTTP IDE diff-review in sandboxed terminal sessions · `12-17 12:13`
-5. 🔀 Opened PR [#21031](https://github.com/QwenLM/qwen-code/pull/21031) fix(ci): bound Prettier parallel workers to cgroup-aware CPU count · `12-17 12:03`
+1. 🔀 Opened PR [#21112](https://github.com/QwenLM/qwen-code/pull/21112) test(serve): extract the shared server fixture for domain suites · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-17 19:10`
+2. 🔀 Opened PR [#21105](https://github.com/QwenLM/qwen-code/pull/21105) ci: switch hosted Node and Fedora pulls to GHCR and drop weekly sync · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-17 18:35`
+3. ✅ Closed issue [#340](https://github.com/QwenLM/qwen-code-docs/issues/340) Daily translation sync is failing · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) · `12-17 18:21`
+4. 📝 Opened issue [#21095](https://github.com/QwenLM/qwen-code/issues/21095) ci: switch remaining hosted base-image consumers to GHCR mirror (Phase 2 of #21048) · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-17 18:20`
+5. ✅ Closed issue [#21078](https://github.com/QwenLM/qwen-code/issues/21078) feat(web-shell): unify sidebar attention and background status colors as theme tokens · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-17 18:16`
 
 <!--END_SECTION:activity-->
 
