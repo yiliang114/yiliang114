@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **447** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 439 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **457** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 449 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. 🔀 Opened PR [#21275](https://github.com/QwenLM/qwen-code/pull/21275) chore(github): route new issue chooser to Discussions and docs · `12-18 20:02`
-2. 📝 Opened issue [#21274](https://github.com/QwenLM/qwen-code/issues/21274) fix(core): prevent prose loss in TaskNotificationLeakFilter for role-prefixed holds… · `12-18 19:56`
-3. 📝 Opened issue [#21271](https://github.com/QwenLM/qwen-code/issues/21271) feat(memory): Let Dream prioritize oversized memory files and report what it compacted · `12-18 19:33`
-4. 🔀 Opened PR [#21269](https://github.com/QwenLM/qwen-code/pull/21269) perf(ci): exclude test files from CodeQL JS scans and route nightlies to off-peak ECS… · `12-18 19:25`
-5. 📝 Opened issue [#21268](https://github.com/QwenLM/qwen-code/issues/21268) Evaluate Bun AOT for faster CLI and ACP cold starts and lower memory use · `12-18 19:25`
+1. 🟣 Merged PR [#21294](https://github.com/QwenLM/qwen-code/pull/21294) perf(cli): migrate 48 CLI modules, serve test fixtures, and paired mocks off Core root… · `12-19 01:44`
+2. 🔀 Opened PR [#21315](https://github.com/QwenLM/qwen-code/pull/21315) perf(scripts): extend startup benchmark for executables and record Bun AOT evaluation · `12-19 00:35`
+3. 🟣 Merged PR [#21305](https://github.com/QwenLM/qwen-code/pull/21305) test(managed-agent): prevent failed child action deliveries from requeuing after stop or… · `12-19 00:26`
+4. 🟣 Merged PR [#21229](https://github.com/QwenLM/qwen-code/pull/21229) fix(core): pass repetitive-call context across compaction recovery · `12-19 00:05`
+5. 🟣 Merged PR [#21286](https://github.com/QwenLM/qwen-code/pull/21286) fix(acp): open provider setup for terminal authentication in Zed · `12-18 23:19`
 
 <!--END_SECTION:activity-->
 
