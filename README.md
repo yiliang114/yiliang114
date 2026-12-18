@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **437** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 429 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **436** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 428 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. 🔀 Opened PR [#21167](https://github.com/QwenLM/qwen-code/pull/21167) fix(desktop): accept GHCR mirror containers in release checks · `12-18 01:34`
-2. ✅ Closed issue [#21135](https://github.com/QwenLM/qwen-code/issues/21135) Web Shell: compact mode hides a turn’s artifact card when history starts mid-turn · `12-18 00:53`
-3. 🟣 Merged PR [#21142](https://github.com/QwenLM/qwen-code/pull/21142) fix(web-shell): keep artifact cards when compact history starts mid-turn · `12-18 00:53`
-4. ✅ Closed issue [#21137](https://github.com/QwenLM/qwen-code/issues/21137) Ecosystem listing proposal: Memory Cloud — cloud memory shared between Qwen Code and… · `12-18 00:52`
-5. ✅ Closed issue [#21085](https://github.com/QwenLM/qwen-code/issues/21085) tracking(serve): split packages/cli/src/serve/server.test.ts into domain-scoped suites · `12-17 23:46`
+1. ✅ Closed issue [#21162](https://github.com/QwenLM/qwen-code/issues/21162) Main CI failed: Desktop Checks — Desktop Checks \> … \> Run desktop release tests (+7 more) · `12-18 12:30`
+2. 🟣 Merged PR [#21167](https://github.com/QwenLM/qwen-code/pull/21167) fix(desktop): accept GHCR mirror containers in release checks · `12-18 12:30`
+3. 🔀 Opened PR [#21210](https://github.com/QwenLM/qwen-code/pull/21210) test(cli): isolate retry and Mem0 request checks from follow-up suggestions · `12-18 12:01`
+4. ✅ Closed issue [#21135](https://github.com/QwenLM/qwen-code/issues/21135) Web Shell: compact mode hides a turn’s artifact card when history starts mid-turn · `12-18 00:53`
+5. 🟣 Merged PR [#21142](https://github.com/QwenLM/qwen-code/pull/21142) fix(web-shell): keep artifact cards when compact history starts mid-turn · `12-18 00:53`
 
 <!--END_SECTION:activity-->
 
