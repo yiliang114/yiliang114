@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **436** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 428 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **447** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 439 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. ✅ Closed issue [#21162](https://github.com/QwenLM/qwen-code/issues/21162) Main CI failed: Desktop Checks — Desktop Checks \> … \> Run desktop release tests (+7 more) · `12-18 12:30`
-2. 🟣 Merged PR [#21167](https://github.com/QwenLM/qwen-code/pull/21167) fix(desktop): accept GHCR mirror containers in release checks · `12-18 12:30`
-3. 🔀 Opened PR [#21210](https://github.com/QwenLM/qwen-code/pull/21210) test(cli): isolate retry and Mem0 request checks from follow-up suggestions · `12-18 12:01`
-4. ✅ Closed issue [#21135](https://github.com/QwenLM/qwen-code/issues/21135) Web Shell: compact mode hides a turn’s artifact card when history starts mid-turn · `12-18 00:53`
-5. 🟣 Merged PR [#21142](https://github.com/QwenLM/qwen-code/pull/21142) fix(web-shell): keep artifact cards when compact history starts mid-turn · `12-18 00:53`
+1. 🔀 Opened PR [#21275](https://github.com/QwenLM/qwen-code/pull/21275) chore(github): route new issue chooser to Discussions and docs · `12-18 20:02`
+2. 📝 Opened issue [#21274](https://github.com/QwenLM/qwen-code/issues/21274) fix(core): prevent prose loss in TaskNotificationLeakFilter for role-prefixed holds… · `12-18 19:56`
+3. 📝 Opened issue [#21271](https://github.com/QwenLM/qwen-code/issues/21271) feat(memory): Let Dream prioritize oversized memory files and report what it compacted · `12-18 19:33`
+4. 🔀 Opened PR [#21269](https://github.com/QwenLM/qwen-code/pull/21269) perf(ci): exclude test files from CodeQL JS scans and route nightlies to off-peak ECS… · `12-18 19:25`
+5. 📝 Opened issue [#21268](https://github.com/QwenLM/qwen-code/issues/21268) Evaluate Bun AOT for faster CLI and ACP cold starts and lower memory use · `12-18 19:25`
 
 <!--END_SECTION:activity-->
 
