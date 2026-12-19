@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **457** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 449 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **458** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 450 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. 🟣 Merged PR [#21294](https://github.com/QwenLM/qwen-code/pull/21294) perf(cli): migrate 48 CLI modules, serve test fixtures, and paired mocks off Core root… · `12-19 01:44`
-2. 🔀 Opened PR [#21315](https://github.com/QwenLM/qwen-code/pull/21315) perf(scripts): extend startup benchmark for executables and record Bun AOT evaluation · `12-19 00:35`
-3. 🟣 Merged PR [#21305](https://github.com/QwenLM/qwen-code/pull/21305) test(managed-agent): prevent failed child action deliveries from requeuing after stop or… · `12-19 00:26`
-4. 🟣 Merged PR [#21229](https://github.com/QwenLM/qwen-code/pull/21229) fix(core): pass repetitive-call context across compaction recovery · `12-19 00:05`
-5. 🟣 Merged PR [#21286](https://github.com/QwenLM/qwen-code/pull/21286) fix(acp): open provider setup for terminal authentication in Zed · `12-18 23:19`
+1. ✅ Closed issue [#21060](https://github.com/QwenLM/qwen-code/issues/21060) deflake: packages/cli/src/serve/server-default-bridge-wiring.test.ts › createServeApp… · `12-19 12:08`
+2. 🔀 Opened PR [#21359](https://github.com/QwenLM/qwen-code/pull/21359) test(web-shell): deflake narrow-screen local queue e2e test · `12-19 12:01`
+3. 📝 Opened issue [#21358](https://github.com/QwenLM/qwen-code/issues/21358) Hosted group-scoped sequential hooks discard a hook's repair of malformed shell input · `12-19 11:59`
+4. 🔀 Opened PR [#21355](https://github.com/QwenLM/qwen-code/pull/21355) test(core): stabilize session-search done-exit recovery waits · `12-19 11:50`
+5. 🔀 Opened PR [#21353](https://github.com/QwenLM/qwen-code/pull/21353) test(integration-tests): match coalesced SSE chunks in Web Shell live journal recovery… · `12-19 11:36`
 
 <!--END_SECTION:activity-->
 
