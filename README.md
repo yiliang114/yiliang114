@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **458** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 450 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **480** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 472 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. ✅ Closed issue [#21060](https://github.com/QwenLM/qwen-code/issues/21060) deflake: packages/cli/src/serve/server-default-bridge-wiring.test.ts › createServeApp… · `12-19 12:08`
-2. 🔀 Opened PR [#21359](https://github.com/QwenLM/qwen-code/pull/21359) test(web-shell): deflake narrow-screen local queue e2e test · `12-19 12:01`
-3. 📝 Opened issue [#21358](https://github.com/QwenLM/qwen-code/issues/21358) Hosted group-scoped sequential hooks discard a hook's repair of malformed shell input · `12-19 11:59`
-4. 🔀 Opened PR [#21355](https://github.com/QwenLM/qwen-code/pull/21355) test(core): stabilize session-search done-exit recovery waits · `12-19 11:50`
-5. 🔀 Opened PR [#21353](https://github.com/QwenLM/qwen-code/pull/21353) test(integration-tests): match coalesced SSE chunks in Web Shell live journal recovery… · `12-19 11:36`
+1. ✅ Closed issue [#20732](https://github.com/QwenLM/qwen-code/issues/20732) Main CI failed: Qwen Code CI — no test identified (latest: 2026-12-19) · `12-19 19:38`
+2. 🔀 Opened PR [#21448](https://github.com/QwenLM/qwen-code/pull/21448) fix(ci): keep zero-job PR alerts off main and stabilize platform and Managed Agent tests · `12-19 19:31`
+3. ✅ Closed issue [#21326](https://github.com/QwenLM/qwen-code/issues/21326) Main CI failed: E2E Tests — export-artifact-contract.test.ts \> … \> a produced md… · `12-19 19:26`
+4. 🔀 Opened PR [#21446](https://github.com/QwenLM/qwen-code/pull/21446) fix(core): count provider overhead alongside the full recovery turn · `12-19 19:23`
+5. ✅ Closed issue [#21226](https://github.com/QwenLM/qwen-code/issues/21226) Main CI failed: E2E Tests — interactive/external-context-mem0-write.test.ts \> … \> 'does… · `12-19 19:20`
 
 <!--END_SECTION:activity-->
 
