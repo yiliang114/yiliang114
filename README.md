@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **502** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 494 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **518** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 510 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. 🔀 Opened PR [#21561](https://github.com/QwenLM/qwen-code/pull/21561) feat(scripts): add opt-in Bun AOT preview installer and rollback · `12-20 12:20`
-2. 🔀 Opened PR [#21556](https://github.com/QwenLM/qwen-code/pull/21556) fix(web-shell): filter preview cookies, omit templates and restore Console retries · `12-20 11:41`
-3. 🟣 Merged PR [#21425](https://github.com/QwenLM/qwen-code/pull/21425) feat(web-shell,serve): add click-to-inspect and console diagnostics bridge for live web… · `12-20 11:35`
-4. ✅ Closed issue [#21524](https://github.com/QwenLM/qwen-code/issues/21524) Bugfix issue handoff lacks an untrusted-content rule · `12-20 11:25`
-5. 🟣 Merged PR [#21525](https://github.com/QwenLM/qwen-code/pull/21525) fix(bugfix): mark issue handoffs as untrusted data · `12-20 11:25`
+1. 🟣 Merged PR [#21627](https://github.com/QwenLM/qwen-code/pull/21627) docs(memory): explain checkpoint cache misses on llama.cpp and Ollama · `12-20 19:38`
+2. ✅ Closed issue [#20532](https://github.com/QwenLM/qwen-code/issues/20532) \[skill\] author-hidden + disabled skill name can still reach the Disabled hint when its… · `12-20 19:37`
+3. 🟣 Merged PR [#21625](https://github.com/QwenLM/qwen-code/pull/21625) fix(core): withhold disabled skill hints when discovery is incomplete · `12-20 19:37`
+4. ✅ Closed issue [#21611](https://github.com/QwenLM/qwen-code/issues/21611) bug(serve): interrupted prompts report daemon shutdown when a workspace is reconfigured… · `12-20 19:09`
+5. 🔀 Opened PR [#21626](https://github.com/QwenLM/qwen-code/pull/21626) ci(release): add isolated opt-in Bun AOT Linux preview release workflow · `12-20 18:36`
 
 <!--END_SECTION:activity-->
 
