@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **506** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 498 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **502** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 494 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. 🔀 Opened PR [#21523](https://github.com/QwenLM/qwen-code/pull/21523) test(cli): await the held stream in the dedup regression · `12-20 04:50`
-2. ✅ Closed issue [#21328](https://github.com/QwenLM/qwen-code/issues/21328) deflake: packages/core/src/core/client.test.ts › Gemini Client (client.ts) \>… · `12-20 04:43`
-3. ✅ Closed issue [#19577](https://github.com/QwenLM/qwen-code/issues/19577) Feature: support tools.executionSandbox in qwen serve / ACP (VS Code Companion) · `12-20 03:52`
-4. 🟣 Merged PR [#21368](https://github.com/QwenLM/qwen-code/pull/21368) feat(serve): support tools.executionSandbox in qwen serve · `12-20 03:52`
-5. 🟣 Merged PR [#21515](https://github.com/QwenLM/qwen-code/pull/21515) fix(web-shell): keep test declarations out of the npm package · `12-20 03:21`
+1. 🔀 Opened PR [#21561](https://github.com/QwenLM/qwen-code/pull/21561) feat(scripts): add opt-in Bun AOT preview installer and rollback · `12-20 12:20`
+2. 🔀 Opened PR [#21556](https://github.com/QwenLM/qwen-code/pull/21556) fix(web-shell): filter preview cookies, omit templates and restore Console retries · `12-20 11:41`
+3. 🟣 Merged PR [#21425](https://github.com/QwenLM/qwen-code/pull/21425) feat(web-shell,serve): add click-to-inspect and console diagnostics bridge for live web… · `12-20 11:35`
+4. ✅ Closed issue [#21524](https://github.com/QwenLM/qwen-code/issues/21524) Bugfix issue handoff lacks an untrusted-content rule · `12-20 11:25`
+5. 🟣 Merged PR [#21525](https://github.com/QwenLM/qwen-code/pull/21525) fix(bugfix): mark issue handoffs as untrusted data · `12-20 11:25`
 
 <!--END_SECTION:activity-->
 
