@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **527** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 519 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **542** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 533 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8 · [registry](https://github.com/agentclientprotocol/registry) 1
 
-1. 🔀 Opened PR [#899](https://github.com/agentclientprotocol/registry/pull/899) Remove the deprecated --experimental-skills flag from Qwen Code · [registry](https://github.com/agentclientprotocol/registry) · `12-21 12:45`
-2. ✅ Closed issue [#18379](https://github.com/QwenLM/qwen-code/issues/18379) \`qwen -p\` without \`--approval-mode\` reads files outside the workspace that… · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-21 11:56`
-3. 🟣 Merged PR [#21673](https://github.com/QwenLM/qwen-code/pull/21673) fix(permissions): require manual approval for out-of-workspace reads in AUTO mode · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-21 11:56`
-4. 🔀 Opened PR [#21690](https://github.com/QwenLM/qwen-code/pull/21690) chore(zed): retire the legacy extension in favor of the ACP Registry · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-21 11:50`
-5. 📝 Opened issue [#21687](https://github.com/QwenLM/qwen-code/issues/21687) Zed extension manifest still pins Qwen Code 0.10.0 on all four platforms · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-21 11:44`
+1. 🔀 Opened PR [#21795](https://github.com/QwenLM/qwen-code/pull/21795) chore(codeowners): add @yiliang114 and @qqqys to release and security workflows · `12-21 22:30`
+2. ✅ Closed issue [#11991](https://github.com/QwenLM/qwen-code/issues/11991) Deferred review findings from PR #11974: fix(ci): gate the Linux E2E legs on a disk… · `12-21 22:24`
+3. 🟣 Merged PR [#21747](https://github.com/QwenLM/qwen-code/pull/21747) fix(ci): restore shared runner lock ownership · `12-21 22:24`
+4. 🟣 Merged PR [#21765](https://github.com/QwenLM/qwen-code/pull/21765) chore(ci): remove unused ECS release-host runner routing · `12-21 22:22`
+5. 📝 Opened issue [#21793](https://github.com/QwenLM/qwen-code/issues/21793) feat(managed-agent): support multiple logical workspaces on a shared external… · `12-21 22:00`
 
 <!--END_SECTION:activity-->
 
