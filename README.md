@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **524** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 516 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
+> 🟣 **527** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 519 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8
 
-1. ✅ Closed issue [#19676](https://github.com/QwenLM/qwen-code/issues/19676) Main CI failed: Qwen Code CI — scripts/tests/ts-file-size-ratchet.test.js \> … \> keeps… · `12-21 02:29`
-2. ✅ Closed issue [#20783](https://github.com/QwenLM/qwen-code/issues/20783) Main CI failed: E2E Tests — no test identified (latest: 2026-12-20) · `12-20 22:57`
-3. ✅ Closed issue [#21548](https://github.com/QwenLM/qwen-code/issues/21548) Alternating grep\_search calls can repeat the same results and incomplete searches… · `12-20 22:14`
-4. 🟣 Merged PR [#21617](https://github.com/QwenLM/qwen-code/pull/21617) fix(core): bound stalled tool batches and finish from existing evidence · `12-20 22:14`
-5. 🔀 Opened PR [#21642](https://github.com/QwenLM/qwen-code/pull/21642) refactor(acp-bridge): organize src into domain modules with collocated tests · `12-20 22:10`
+1. 🔀 Opened PR [#899](https://github.com/agentclientprotocol/registry/pull/899) Remove the deprecated --experimental-skills flag from Qwen Code · [registry](https://github.com/agentclientprotocol/registry) · `12-21 12:45`
+2. ✅ Closed issue [#18379](https://github.com/QwenLM/qwen-code/issues/18379) \`qwen -p\` without \`--approval-mode\` reads files outside the workspace that… · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-21 11:56`
+3. 🟣 Merged PR [#21673](https://github.com/QwenLM/qwen-code/pull/21673) fix(permissions): require manual approval for out-of-workspace reads in AUTO mode · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-21 11:56`
+4. 🔀 Opened PR [#21690](https://github.com/QwenLM/qwen-code/pull/21690) chore(zed): retire the legacy extension in favor of the ACP Registry · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-21 11:50`
+5. 📝 Opened issue [#21687](https://github.com/QwenLM/qwen-code/issues/21687) Zed extension manifest still pins Qwen Code 0.10.0 on all four platforms · [qwen-code](https://github.com/QwenLM/qwen-code) · `12-21 11:44`
 
 <!--END_SECTION:activity-->
 
