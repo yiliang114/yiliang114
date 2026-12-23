@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **567** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 552 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **586** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 571 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🟣 Merged PR [#21882](https://github.com/QwenLM/qwen-code/pull/21882) fix(permissions): enforce Read deny in folder traversal and unwrap wrapped shell… · `12-23 13:12`
-2. 🔀 Opened PR [#22062](https://github.com/QwenLM/qwen-code/pull/22062) fix(web-shell): block PR review and merge after file diff head mismatch · `12-23 13:06`
-3. 🔀 Opened PR [#22060](https://github.com/QwenLM/qwen-code/pull/22060) fix(web-shell): reveal and scroll PR comment links when filtered · `12-23 12:56`
-4. 🔀 Opened PR [#22040](https://github.com/QwenLM/qwen-code/pull/22040) feat(web-shell): preview draft images above compact composers · `12-23 11:07`
-5. 🔀 Opened PR [#22036](https://github.com/QwenLM/qwen-code/pull/22036) fix(deps): clear high-severity production audit findings · `12-23 10:58`
+1. ✅ Closed issue [#22078](https://github.com/QwenLM/qwen-code/issues/22078) bug(core): upstream "Malformed Qwen4 tool call: text outside a parameter" aborts… · `12-23 21:23`
+2. 🟣 Merged PR [#22135](https://github.com/QwenLM/qwen-code/pull/22135) fix(core): retry upstream malformed model-output tool-call errors · `12-23 21:23`
+3. 🟣 Merged PR [#22114](https://github.com/QwenLM/qwen-code/pull/22114) feat(web-shell): add interactive selection prompt to Markdown document previews · `12-23 21:10`
+4. 🟣 Merged PR [#22110](https://github.com/QwenLM/qwen-code/pull/22110) feat(goal-stages): add persistent session goal stages runtime, daemon API, and SDK · `12-23 21:00`
+5. 🟣 Merged PR [#21908](https://github.com/QwenLM/qwen-code/pull/21908) feat(cli): wire Bun AOT preview updater to isolated GitHub release feed · `12-23 20:57`
 
 <!--END_SECTION:activity-->
 
