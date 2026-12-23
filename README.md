@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **568** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 553 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **567** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 552 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. ✅ Closed issue [#21987](https://github.com/QwenLM/qwen-code/issues/21987) Web Shell: show an HTML source file and its saved preview on one card · `12-23 04:55`
-2. 🟣 Merged PR [#21993](https://github.com/QwenLM/qwen-code/pull/21993) feat(web-shell): show linked HTML source file and saved preview on one card · `12-23 04:55`
-3. 🔀 Opened PR [#22013](https://github.com/QwenLM/qwen-code/pull/22013) fix: Fix missing number syntax color in Qwen Dark theme · `12-23 04:38`
-4. ✅ Closed issue [#21892](https://github.com/QwenLM/qwen-code/issues/21892) test(desktop,serve): restore Desktop create\_project regression tests and refine commit… · `12-23 04:27`
-5. 🟣 Merged PR [#22009](https://github.com/QwenLM/qwen-code/pull/22009) fix(desktop,serve): preserve Desktop commit errors and restore regression tests · `12-23 04:27`
+1. 🟣 Merged PR [#21882](https://github.com/QwenLM/qwen-code/pull/21882) fix(permissions): enforce Read deny in folder traversal and unwrap wrapped shell… · `12-23 13:12`
+2. 🔀 Opened PR [#22062](https://github.com/QwenLM/qwen-code/pull/22062) fix(web-shell): block PR review and merge after file diff head mismatch · `12-23 13:06`
+3. 🔀 Opened PR [#22060](https://github.com/QwenLM/qwen-code/pull/22060) fix(web-shell): reveal and scroll PR comment links when filtered · `12-23 12:56`
+4. 🔀 Opened PR [#22040](https://github.com/QwenLM/qwen-code/pull/22040) feat(web-shell): preview draft images above compact composers · `12-23 11:07`
+5. 🔀 Opened PR [#22036](https://github.com/QwenLM/qwen-code/pull/22036) fix(deps): clear high-severity production audit findings · `12-23 10:58`
 
 <!--END_SECTION:activity-->
 
