@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **586** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 571 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **597** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 582 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. ✅ Closed issue [#22078](https://github.com/QwenLM/qwen-code/issues/22078) bug(core): upstream "Malformed Qwen4 tool call: text outside a parameter" aborts… · `12-23 21:23`
-2. 🟣 Merged PR [#22135](https://github.com/QwenLM/qwen-code/pull/22135) fix(core): retry upstream malformed model-output tool-call errors · `12-23 21:23`
-3. 🟣 Merged PR [#22114](https://github.com/QwenLM/qwen-code/pull/22114) feat(web-shell): add interactive selection prompt to Markdown document previews · `12-23 21:10`
-4. 🟣 Merged PR [#22110](https://github.com/QwenLM/qwen-code/pull/22110) feat(goal-stages): add persistent session goal stages runtime, daemon API, and SDK · `12-23 21:00`
-5. 🟣 Merged PR [#21908](https://github.com/QwenLM/qwen-code/pull/21908) feat(cli): wire Bun AOT preview updater to isolated GitHub release feed · `12-23 20:57`
+1. ✅ Closed issue [#22178](https://github.com/QwenLM/qwen-code/issues/22178) Release Failed for v0.31.0-nightly.20261223.ea2b7be1 on 2026-12-23 · `12-24 06:06`
+2. ✅ Closed issue [#22071](https://github.com/QwenLM/qwen-code/issues/22071) Main CI failed: Managed Agent gate — ManagedSchemaJournalMySqlIT.definitionCommitKeepsSca… · `12-24 06:06`
+3. ✅ Closed issue [#22160](https://github.com/QwenLM/qwen-code/issues/22160) Main CI failed: Desktop Checks — Desktop Checks \> … \> Prepare bundled runtime (+6 more) · `12-24 06:06`
+4. 🟣 Merged PR [#22166](https://github.com/QwenLM/qwen-code/pull/22166) fix: Raise npm package unpacked-size budget to 164 MiB · `12-24 06:06`
+5. 🟣 Merged PR [#22163](https://github.com/QwenLM/qwen-code/pull/22163) fix(core): classify length-truncated trailing nameless tool call as MAX\_TOKENS · `12-24 02:18`
 
 <!--END_SECTION:activity-->
 
