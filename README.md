@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **602** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 587 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **622** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 607 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🟣 Merged PR [#22206](https://github.com/QwenLM/qwen-code/pull/22206) feat(bun-aot): add signed and notarized macOS arm64 preview release lane · `12-24 13:08`
-2. 🟣 Merged PR [#22195](https://github.com/QwenLM/qwen-code/pull/22195) fix(ci): pin verify proxy from workflow\_sha and enable OpenAI pool on pr-review · `12-24 13:02`
-3. 🔀 Opened PR [#22242](https://github.com/QwenLM/qwen-code/pull/22242) ci(security): separate SDK release builds from publish credentials · `12-24 13:01`
-4. 🔀 Opened PR [#22240](https://github.com/QwenLM/qwen-code/pull/22240) test(cli): pin cross-workspace background workflow notification isolation · `12-24 12:55`
-5. 🔀 Opened PR [#22239](https://github.com/QwenLM/qwen-code/pull/22239) fix(ci): isolate autofix repair step inside env -i clean child · `12-24 12:52`
+1. ✅ Closed issue [#22193](https://github.com/QwenLM/qwen-code/issues/22193) chore(web-shell): simplify and slim down experimental Goal Stages UI surface · `12-24 21:03`
+2. 🟣 Merged PR [#22246](https://github.com/QwenLM/qwen-code/pull/22246) chore(web-shell): gate Goal Stages cockpit, clarify activation copy, and tighten… · `12-24 21:03`
+3. ✅ Closed issue [#15514](https://github.com/QwenLM/qwen-code/issues/15514) release: gate the SDK release on hermetic suites and an endpoint preflight · `12-24 20:57`
+4. ✅ Closed issue [#22291](https://github.com/QwenLM/qwen-code/issues/22291) SDK Release Failed for v0.1.61 on 2026-12-24 · `12-24 20:57`
+5. 🔀 Opened PR [#22319](https://github.com/QwenLM/qwen-code/pull/22319) ci: harden multi-tenant OpenAI pool proxy timeouts and document host setup · `12-24 20:17`
 
 <!--END_SECTION:activity-->
 
