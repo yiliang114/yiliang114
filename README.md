@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **597** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 582 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **602** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 587 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. ✅ Closed issue [#22178](https://github.com/QwenLM/qwen-code/issues/22178) Release Failed for v0.31.0-nightly.20261223.ea2b7be1 on 2026-12-23 · `12-24 06:06`
-2. ✅ Closed issue [#22071](https://github.com/QwenLM/qwen-code/issues/22071) Main CI failed: Managed Agent gate — ManagedSchemaJournalMySqlIT.definitionCommitKeepsSca… · `12-24 06:06`
-3. ✅ Closed issue [#22160](https://github.com/QwenLM/qwen-code/issues/22160) Main CI failed: Desktop Checks — Desktop Checks \> … \> Prepare bundled runtime (+6 more) · `12-24 06:06`
-4. 🟣 Merged PR [#22166](https://github.com/QwenLM/qwen-code/pull/22166) fix: Raise npm package unpacked-size budget to 164 MiB · `12-24 06:06`
-5. 🟣 Merged PR [#22163](https://github.com/QwenLM/qwen-code/pull/22163) fix(core): classify length-truncated trailing nameless tool call as MAX\_TOKENS · `12-24 02:18`
+1. 🟣 Merged PR [#22206](https://github.com/QwenLM/qwen-code/pull/22206) feat(bun-aot): add signed and notarized macOS arm64 preview release lane · `12-24 13:08`
+2. 🟣 Merged PR [#22195](https://github.com/QwenLM/qwen-code/pull/22195) fix(ci): pin verify proxy from workflow\_sha and enable OpenAI pool on pr-review · `12-24 13:02`
+3. 🔀 Opened PR [#22242](https://github.com/QwenLM/qwen-code/pull/22242) ci(security): separate SDK release builds from publish credentials · `12-24 13:01`
+4. 🔀 Opened PR [#22240](https://github.com/QwenLM/qwen-code/pull/22240) test(cli): pin cross-workspace background workflow notification isolation · `12-24 12:55`
+5. 🔀 Opened PR [#22239](https://github.com/QwenLM/qwen-code/pull/22239) fix(ci): isolate autofix repair step inside env -i clean child · `12-24 12:52`
 
 <!--END_SECTION:activity-->
 
