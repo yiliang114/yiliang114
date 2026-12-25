@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **643** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 628 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **654** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 639 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🟣 Merged PR [#22422](https://github.com/QwenLM/qwen-code/pull/22422) perf(ci): skip Linux CI native audio build, prune unused jsdom pragmas, and add… · `12-25 19:30`
-2. 🔀 Opened PR [#22452](https://github.com/QwenLM/qwen-code/pull/22452) docs(serve): sync namedStoreFailure contract comment and journal recovery test links · `12-25 19:13`
-3. 🟣 Merged PR [#22412](https://github.com/QwenLM/qwen-code/pull/22412) feat(memory): report pending\_entries and flush trigger in extract telemetry · `12-25 19:10`
-4. 🟣 Merged PR [#22431](https://github.com/QwenLM/qwen-code/pull/22431) ci(release): address build cache review follow-ups and sync docs · `12-25 19:07`
-5. 🟣 Merged PR [#22416](https://github.com/QwenLM/qwen-code/pull/22416) test(managed-runtime): pin sealing a re-acquired lease on fenced settlement · `12-25 19:03`
+1. 🔀 Opened PR [#22510](https://github.com/QwenLM/qwen-code/pull/22510) fix(release): raise npm package unpacked-size budget to 168 MiB · `12-26 05:44`
+2. 🟣 Merged PR [#22469](https://github.com/QwenLM/qwen-code/pull/22469) feat(core): add Swarm runtime and experimental setting · `12-26 05:23`
+3. 🔀 Opened PR [#22506](https://github.com/QwenLM/qwen-code/pull/22506) fix: Wait for the MCP pool's background close in MCP session tests · `12-26 03:54`
+4. 🔀 Opened PR [#22505](https://github.com/QwenLM/qwen-code/pull/22505) test(managed-runtime): pin activation renewal resumption after in-flight settlement · `12-26 03:28`
+5. 🟣 Merged PR [#22487](https://github.com/QwenLM/qwen-code/pull/22487) fix(managed-runtime): settle pending journal writes before activation release · `12-26 03:12`
 
 <!--END_SECTION:activity-->
 
