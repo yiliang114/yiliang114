@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **631** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 616 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **629** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 614 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. ✅ Closed issue [#21825](https://github.com/QwenLM/qwen-code/issues/21825) Deleted session cron job's prompt keeps being re-delivered as user turns after… · `12-25 05:09`
-2. 🟣 Merged PR [#22359](https://github.com/QwenLM/qwen-code/pull/22359) fix(cli,core): drop queued cron prompts after job deletion · `12-25 05:09`
-3. ✅ Closed issue [#21810](https://github.com/QwenLM/qwen-code/issues/21810) perf(channels): bound/prune managed GitLab skippedTodos and reduce \>10k… · `12-25 04:10`
-4. 🟣 Merged PR [#22356](https://github.com/QwenLM/qwen-code/pull/22356) perf(channels): bound managed GitLab skippedTodos and skip steady-state \>10k… · `12-25 04:10`
-5. ✅ Closed issue [#18430](https://github.com/QwenLM/qwen-code/issues/18430) test(managed-agent): add a native minimal example with Dockerized Session verification · `12-25 03:27`
+1. 🔀 Opened PR [#22382](https://github.com/QwenLM/qwen-code/pull/22382) ci: recognize trial-merged base tip in lint gate freshness and exempt harness/qwen… · `12-25 10:35`
+2. ✅ Closed issue [#14971](https://github.com/QwenLM/qwen-code/issues/14971) ci(sdk-java): follow-ups from #14936 — MariaDB coverage is now unfalsifiable, and stale… · `12-25 10:35`
+3. ✅ Closed issue [#15120](https://github.com/QwenLM/qwen-code/issues/15120) Deferred review findings from PR #15003: feat(ci): restore a MariaDB leg for the… · `12-25 10:33`
+4. 📝 Opened issue [#22380](https://github.com/QwenLM/qwen-code/issues/22380) Swarm (Phase 3): Graph views (Hive / Mentions) and timeline Replay for Web Shell Swarm… · `12-25 10:26`
+5. 📝 Opened issue [#22379](https://github.com/QwenLM/qwen-code/issues/22379) Swarm (Phase 2): Web Shell Swarm panel (Overview, Board, Members) and CLI /swarm board · `12-25 10:26`
 
 <!--END_SECTION:activity-->
 
