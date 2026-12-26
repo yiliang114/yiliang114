@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **654** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 639 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **657** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 642 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🔀 Opened PR [#22510](https://github.com/QwenLM/qwen-code/pull/22510) fix(release): raise npm package unpacked-size budget to 168 MiB · `12-26 05:44`
-2. 🟣 Merged PR [#22469](https://github.com/QwenLM/qwen-code/pull/22469) feat(core): add Swarm runtime and experimental setting · `12-26 05:23`
-3. 🔀 Opened PR [#22506](https://github.com/QwenLM/qwen-code/pull/22506) fix: Wait for the MCP pool's background close in MCP session tests · `12-26 03:54`
-4. 🔀 Opened PR [#22505](https://github.com/QwenLM/qwen-code/pull/22505) test(managed-runtime): pin activation renewal resumption after in-flight settlement · `12-26 03:28`
-5. 🟣 Merged PR [#22487](https://github.com/QwenLM/qwen-code/pull/22487) fix(managed-runtime): settle pending journal writes before activation release · `12-26 03:12`
+1. 🟣 Merged PR [#22547](https://github.com/QwenLM/qwen-code/pull/22547) docs(ci): document Compare ancestry guard and non-Vitest preamble fallback · `12-26 13:10`
+2. 🟣 Merged PR [#22544](https://github.com/QwenLM/qwen-code/pull/22544) test(serve): pin unsettled-append recovery classification for send\_message consumers · `12-26 13:04`
+3. 🟣 Merged PR [#22535](https://github.com/QwenLM/qwen-code/pull/22535) perf(ci): wire preview E2E, workspace test cache, reverse-import selection, and… · `12-26 12:58`
+4. ✅ Closed issue [#22518](https://github.com/QwenLM/qwen-code/issues/22518) Count the first output when setting gen\_ai.response.time\_to\_first\_chunk · `12-26 12:48`
+5. 🟣 Merged PR [#22531](https://github.com/QwenLM/qwen-code/pull/22531) fix(core): record time\_to\_first\_chunk on first output chunk · `12-26 12:48`
 
 <!--END_SECTION:activity-->
 
