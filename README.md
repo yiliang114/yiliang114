@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **668** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 653 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **675** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 660 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. ✅ Closed issue [#14426](https://github.com/QwenLM/qwen-code/issues/14426) Deferred review findings from PR #14385: feat(ci): compile the Java modules on pull… · `12-26 20:16`
-2. 🟣 Merged PR [#22585](https://github.com/QwenLM/qwen-code/pull/22585) fix(ci): classify transient Maven transfer failures as infra on main CI · `12-26 20:16`
-3. ✅ Closed issue [#14127](https://github.com/QwenLM/qwen-code/issues/14127) Deferred review findings from PR #13902: feat: project agent identity and Agent Team… · `12-26 20:10`
-4. 🟣 Merged PR [#22583](https://github.com/QwenLM/qwen-code/pull/22583) docs(sdk,web-shell): align agent identity contract comments with shipped behavior · `12-26 20:10`
-5. 🔀 Opened PR [#22592](https://github.com/QwenLM/qwen-code/pull/22592) fix(ci): repair workspace test cache restore/cross-arch hits, behind-base scoping, and… · `12-26 20:06`
+1. 🟣 Merged PR [#22637](https://github.com/QwenLM/qwen-code/pull/22637) test(managed-agent): gate remaining FG11c parked-tool crash and stale-lease takeover · `12-27 04:27`
+2. ✅ Closed issue [#22639](https://github.com/QwenLM/qwen-code/issues/22639) Managed Agent: recovery reports nextTurnAllowed=false after the first Turn times out… · `12-27 02:45`
+3. ✅ Closed issue [#22650](https://github.com/QwenLM/qwen-code/issues/22650) Managed Agent: a timed-out MCP read of a Session with no Turn can repeatedly consume a… · `12-27 02:45`
+4. ✅ Closed issue [#22610](https://github.com/QwenLM/qwen-code/issues/22610) bug(daemon/desktop): ACP child never receives the initialize request — session load 504… · `12-27 00:22`
+5. 🟣 Merged PR [#22619](https://github.com/QwenLM/qwen-code/pull/22619) fix(serve,cli): forward standby stdin across sandbox re-exec and skip standby under… · `12-27 00:22`
 
 <!--END_SECTION:activity-->
 
