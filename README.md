@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **675** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 660 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **670** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 655 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🟣 Merged PR [#22637](https://github.com/QwenLM/qwen-code/pull/22637) test(managed-agent): gate remaining FG11c parked-tool crash and stale-lease takeover · `12-27 04:27`
-2. ✅ Closed issue [#22639](https://github.com/QwenLM/qwen-code/issues/22639) Managed Agent: recovery reports nextTurnAllowed=false after the first Turn times out… · `12-27 02:45`
-3. ✅ Closed issue [#22650](https://github.com/QwenLM/qwen-code/issues/22650) Managed Agent: a timed-out MCP read of a Session with no Turn can repeatedly consume a… · `12-27 02:45`
-4. ✅ Closed issue [#22610](https://github.com/QwenLM/qwen-code/issues/22610) bug(daemon/desktop): ACP child never receives the initialize request — session load 504… · `12-27 00:22`
-5. 🟣 Merged PR [#22619](https://github.com/QwenLM/qwen-code/pull/22619) fix(serve,cli): forward standby stdin across sandbox re-exec and skip standby under… · `12-27 00:22`
+1. 🔀 Opened PR [#22696](https://github.com/QwenLM/qwen-code/pull/22696) test(managed-agent): gate FG6e SSE-gap resume through public Workspace Turn admission · `12-27 11:45`
+2. 🔀 Opened PR [#22687](https://github.com/QwenLM/qwen-code/pull/22687) fix(managed-agent,web-shell): project terminal response failure codes on pending actions · `12-27 11:21`
+3. 🟣 Merged PR [#22670](https://github.com/QwenLM/qwen-code/pull/22670) fix: Stabilize macOS file watcher and git conflict preflight unit tests · `12-27 11:19`
+4. ✅ Closed issue [#14308](https://github.com/QwenLM/qwen-code/issues/14308) test(cli): keep managed session-store loopback gates conformant · `12-27 11:18`
+5. 🟣 Merged PR [#22683](https://github.com/QwenLM/qwen-code/pull/22683) test(serve): keep managed session-store loopback gates conformant · `12-27 11:18`
 
 <!--END_SECTION:activity-->
 
