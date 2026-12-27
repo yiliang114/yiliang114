@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **673** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 658 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **683** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 668 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. ✅ Closed issue [#13898](https://github.com/QwenLM/qwen-code/issues/13898) Web Shell: show live status of background subagents (running/done, elapsed, N remaining)… · `12-27 18:45`
-2. 🟣 Merged PR [#22720](https://github.com/QwenLM/qwen-code/pull/22720) docs(serve): restore REST integration docs contract after #22704 · `12-27 18:45`
-3. 🔀 Opened PR [#22719](https://github.com/QwenLM/qwen-code/pull/22719) fix(memory): cap description length in legacy recall and memory writer prompts · `12-27 17:24`
-4. 🟣 Merged PR [#22709](https://github.com/QwenLM/qwen-code/pull/22709) fix(web-shell): hydrate context window on model selection and context refresh · `12-27 16:48`
-5. 🔀 Opened PR [#22706](https://github.com/QwenLM/qwen-code/pull/22706) fix(ci): reject Flyway migrations outside managed-schema · `12-27 14:54`
+1. ✅ Closed issue [#10839](https://github.com/QwenLM/qwen-code/issues/10839) Deferred review findings from PR #10758 · `12-28 04:59`
+2. 🔀 Opened PR [#22801](https://github.com/QwenLM/qwen-code/pull/22801) test(managed-agent): gate FG8c held-Runtime backfill across Broker restart · `12-28 03:11`
+3. ✅ Closed issue [#17315](https://github.com/QwenLM/qwen-code/issues/17315) feat(core): derive image token estimates from resolution instead of the flat constant · `12-28 02:44`
+4. 🔀 Opened PR [#22795](https://github.com/QwenLM/qwen-code/pull/22795) fix(web-shell): wire "Ask for details" into async question cards · `12-28 02:33`
+5. 🟣 Merged PR [#22719](https://github.com/QwenLM/qwen-code/pull/22719) fix(memory): cap description length in legacy recall and memory writer prompts · `12-28 02:18`
 
 <!--END_SECTION:activity-->
 
