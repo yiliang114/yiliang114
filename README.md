@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **670** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 655 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **673** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 658 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🔀 Opened PR [#22696](https://github.com/QwenLM/qwen-code/pull/22696) test(managed-agent): gate FG6e SSE-gap resume through public Workspace Turn admission · `12-27 11:45`
-2. 🔀 Opened PR [#22687](https://github.com/QwenLM/qwen-code/pull/22687) fix(managed-agent,web-shell): project terminal response failure codes on pending actions · `12-27 11:21`
-3. 🟣 Merged PR [#22670](https://github.com/QwenLM/qwen-code/pull/22670) fix: Stabilize macOS file watcher and git conflict preflight unit tests · `12-27 11:19`
-4. ✅ Closed issue [#14308](https://github.com/QwenLM/qwen-code/issues/14308) test(cli): keep managed session-store loopback gates conformant · `12-27 11:18`
-5. 🟣 Merged PR [#22683](https://github.com/QwenLM/qwen-code/pull/22683) test(serve): keep managed session-store loopback gates conformant · `12-27 11:18`
+1. ✅ Closed issue [#13898](https://github.com/QwenLM/qwen-code/issues/13898) Web Shell: show live status of background subagents (running/done, elapsed, N remaining)… · `12-27 18:45`
+2. 🟣 Merged PR [#22720](https://github.com/QwenLM/qwen-code/pull/22720) docs(serve): restore REST integration docs contract after #22704 · `12-27 18:45`
+3. 🔀 Opened PR [#22719](https://github.com/QwenLM/qwen-code/pull/22719) fix(memory): cap description length in legacy recall and memory writer prompts · `12-27 17:24`
+4. 🟣 Merged PR [#22709](https://github.com/QwenLM/qwen-code/pull/22709) fix(web-shell): hydrate context window on model selection and context refresh · `12-27 16:48`
+5. 🔀 Opened PR [#22706](https://github.com/QwenLM/qwen-code/pull/22706) fix(ci): reject Flyway migrations outside managed-schema · `12-27 14:54`
 
 <!--END_SECTION:activity-->
 
