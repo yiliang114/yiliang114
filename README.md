@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **683** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 668 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **698** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 683 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🔀 Opened PR [#22840](https://github.com/QwenLM/qwen-code/pull/22840) perf(ci): scale Linux unit tests to 3 shards and add docs-only sparse checkout · `12-28 13:31`
-2. 🔀 Opened PR [#22838](https://github.com/QwenLM/qwen-code/pull/22838) perf(tests): split top 4 slowest monolithic unit test suites for parallel execution · `12-28 13:31`
-3. ✅ Closed issue [#22573](https://github.com/QwenLM/qwen-code/issues/22573) Windows: /stats shows the same parent prefix for different projects · `12-28 13:21`
-4. 🔀 Opened PR [#22836](https://github.com/QwenLM/qwen-code/pull/22836) fix(web-shell): guard remote session source lookups with latest-wins and view checks · `12-28 12:31`
-5. ✅ Closed issue [#22543](https://github.com/QwenLM/qwen-code/issues/22543) Slash command \`/extensions list\` shows identical rows for extensions sharing a display… · `12-28 11:45`
+1. 📝 Opened issue [#22947](https://github.com/QwenLM/qwen-code/issues/22947) Managed Agent: support mid-turn "Send now" for queued user messages · `12-28 23:38`
+2. 📝 Opened issue [#22945](https://github.com/QwenLM/qwen-code/issues/22945) feat(managed-agent): support session model and reasoning selection (including thinking… · `12-28 23:18`
+3. ✅ Closed issue [#22916](https://github.com/QwenLM/qwen-code/issues/22916) bug(managed-agent): WorkspaceUserShellService throws identical workspace\_unavailable for… · `12-28 22:26`
+4. 🟣 Merged PR [#22922](https://github.com/QwenLM/qwen-code/pull/22922) fix(managed-agent): distinguish ambiguous user-shell failures with… · `12-28 22:26`
+5. 🔀 Opened PR [#22939](https://github.com/QwenLM/qwen-code/pull/22939) fix(web-shell): show sending and pending feedback for Send now · `12-28 22:24`
 
 <!--END_SECTION:activity-->
 
