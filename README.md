@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **698** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 683 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **691** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 676 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 📝 Opened issue [#22947](https://github.com/QwenLM/qwen-code/issues/22947) Managed Agent: support mid-turn "Send now" for queued user messages · `12-28 23:38`
-2. 📝 Opened issue [#22945](https://github.com/QwenLM/qwen-code/issues/22945) feat(managed-agent): support session model and reasoning selection (including thinking… · `12-28 23:18`
-3. ✅ Closed issue [#22916](https://github.com/QwenLM/qwen-code/issues/22916) bug(managed-agent): WorkspaceUserShellService throws identical workspace\_unavailable for… · `12-28 22:26`
-4. 🟣 Merged PR [#22922](https://github.com/QwenLM/qwen-code/pull/22922) fix(managed-agent): distinguish ambiguous user-shell failures with… · `12-28 22:26`
-5. 🔀 Opened PR [#22939](https://github.com/QwenLM/qwen-code/pull/22939) fix(web-shell): show sending and pending feedback for Send now · `12-28 22:24`
+1. ✅ Closed issue [#13951](https://github.com/QwenLM/qwen-code/issues/13951) CI: Integration Tests (no-AK, No Sandbox) fails at Checkout with "fatal: pack has 1… · `12-29 09:23`
+2. ✅ Closed issue [#22980](https://github.com/QwenLM/qwen-code/issues/22980) deflake: packages/serve/src/inbox/readonly-diagnosis.forbidden-tool.process.test.ts ›… · `12-29 08:51`
+3. 🔀 Opened PR [#22989](https://github.com/QwenLM/qwen-code/pull/22989) fix(web-shell): raise managed-host build heap cap to 4096 MB · `12-29 08:45`
+4. ✅ Closed issue [#22972](https://github.com/QwenLM/qwen-code/issues/22972) deflake: packages/serve/src/inbox/readonly-diagnosis.re-diagnosis.process.test.ts ›… · `12-29 05:52`
+5. 🔀 Opened PR [#22951](https://github.com/QwenLM/qwen-code/pull/22951) feat(managed-agent,web-shell): support mid-turn Send now for queued messages · `12-29 00:32`
 
 <!--END_SECTION:activity-->
 
