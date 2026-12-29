@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **721** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 706 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **728** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 713 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. ✅ Closed issue [#22966](https://github.com/QwenLM/qwen-code/issues/22966) Main CI failed: Managed Agent gate — ManagedSessionAskUserQuestionControlTest.publicAndWe… · `12-29 22:05`
-2. 🟣 Merged PR [#23101](https://github.com/QwenLM/qwen-code/pull/23101) fix: Prevent concurrent mock restubbing in managed-agent ask-user-question tests · `12-29 22:05`
-3. ✅ Closed issue [#22952](https://github.com/QwenLM/qwen-code/issues/22952) Main CI failed: Desktop Checks — Desktop Checks \> … \> Run desktop tests (+2 more) · `12-29 22:00`
-4. ✅ Closed issue [#22978](https://github.com/QwenLM/qwen-code/issues/22978) Windows nightly: the CLI suite stops at its first failure (61 of 1,215 files ran), and… · `12-29 21:46`
-5. 🔀 Opened PR [#23100](https://github.com/QwenLM/qwen-code/pull/23100) fix(tools): align search and list default permissions with managed read roots · `12-29 20:33`
+1. 🔀 Opened PR [#23155](https://github.com/QwenLM/qwen-code/pull/23155) fix(web-shell): keep main prompt answer visible when later background updates land · `12-30 06:44`
+2. 🔀 Opened PR [#23154](https://github.com/QwenLM/qwen-code/pull/23154) fix(release): skip sandbox-image-only clone.mjs in standalone archives · `12-30 06:10`
+3. ✅ Closed issue [#22174](https://github.com/QwenLM/qwen-code/issues/22174) Main CI failed: tui-parity — installed/npm-opentui.test.ts \[… · `12-30 05:04`
+4. 🟣 Merged PR [#23148](https://github.com/QwenLM/qwen-code/pull/23148) fix: Account for clone.mjs in installed npm package inventory · `12-30 05:04`
+5. ✅ Closed issue [#22973](https://github.com/QwenLM/qwen-code/issues/22973) deflake: packages/serve/src/inbox/readonly-diagnosis.re-diagnosis.process.test.ts ›… · `12-30 04:43`
 
 <!--END_SECTION:activity-->
 
