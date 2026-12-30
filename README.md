@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **727** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 712 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **728** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 713 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. ✅ Closed issue [#23170](https://github.com/QwenLM/qwen-code/issues/23170) Main CI failed: Managed Agent gate — HostedPublicWorkspaceIT.v1DetachDrainsBackgroundShel… · `12-30 12:43`
-2. ✅ Closed issue [#23169](https://github.com/QwenLM/qwen-code/issues/23169) Release Failed for N/A on 2026-12-30 · `12-30 12:34`
-3. ✅ Closed issue [#23179](https://github.com/QwenLM/qwen-code/issues/23179) Daily dependency CVE audit failed · `12-30 12:13`
-4. 🟣 Merged PR [#23188](https://github.com/QwenLM/qwen-code/pull/23188) fix(deps): update tar to 8.2.3 to clear high-severity CVE findings · `12-30 12:13`
-5. 🟣 Merged PR [#23176](https://github.com/QwenLM/qwen-code/pull/23176) ci(managed-agent): stop triggering full SDK Java suite on PR approvals · `12-30 12:12`
+1. 🔀 Opened PR [#23331](https://github.com/QwenLM/qwen-code/pull/23331) feat(scripts): auto-resolve latest Bun AOT preview tag when --tag is omitted · `12-30 21:32`
+2. 📝 Opened issue [#23330](https://github.com/QwenLM/qwen-code/issues/23330) Alternating failed shell commands can repeat until the provider rejects the turn · `12-30 21:31`
+3. ✅ Closed issue [#23285](https://github.com/QwenLM/qwen-code/issues/23285) bug(core,cli): compiledExtensionIndexV1 pins silently dropped for standby-bound… · `12-30 21:19`
+4. 🟣 Merged PR [#23304](https://github.com/QwenLM/qwen-code/pull/23304) fix(core,cli): scope compiled extension store guard to bound workspace · `12-30 21:19`
+5. 📝 Opened issue [#23329](https://github.com/QwenLM/qwen-code/issues/23329) Bun AOT Stage 3: dogfooding soak, release.yml consolidation, Windows decision, and… · `12-30 21:19`
 
 <!--END_SECTION:activity-->
 
