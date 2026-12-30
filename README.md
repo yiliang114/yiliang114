@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **728** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 713 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **741** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 726 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🔀 Opened PR [#23331](https://github.com/QwenLM/qwen-code/pull/23331) feat(scripts): auto-resolve latest Bun AOT preview tag when --tag is omitted · `12-30 21:32`
-2. 📝 Opened issue [#23330](https://github.com/QwenLM/qwen-code/issues/23330) Alternating failed shell commands can repeat until the provider rejects the turn · `12-30 21:31`
-3. ✅ Closed issue [#23285](https://github.com/QwenLM/qwen-code/issues/23285) bug(core,cli): compiledExtensionIndexV1 pins silently dropped for standby-bound… · `12-30 21:19`
-4. 🟣 Merged PR [#23304](https://github.com/QwenLM/qwen-code/pull/23304) fix(core,cli): scope compiled extension store guard to bound workspace · `12-30 21:19`
-5. 📝 Opened issue [#23329](https://github.com/QwenLM/qwen-code/issues/23329) Bun AOT Stage 3: dogfooding soak, release.yml consolidation, Windows decision, and… · `12-30 21:19`
+1. 🟣 Merged PR [#23391](https://github.com/QwenLM/qwen-code/pull/23391) feat(serve): add Swarm warm context forking, fork\_reset, and gated KV-cache warming · `12-31 07:23`
+2. ✅ Closed issue [#22686](https://github.com/QwenLM/qwen-code/issues/22686) Main CI failed: Qwen Code CI — src/process-env-guard.test.ts \> … \> allows only… · `12-31 05:50`
+3. 🔀 Opened PR [#23392](https://github.com/QwenLM/qwen-code/pull/23392) fix: Make worker environment routing optional and fence lapsed runtime broker claims · `12-31 04:55`
+4. 🟣 Merged PR [#23375](https://github.com/QwenLM/qwen-code/pull/23375) feat(serve): optimize Swarm selective wake, agent DMs, and concurrent spawning · `12-31 04:07`
+5. 🟣 Merged PR [#23374](https://github.com/QwenLM/qwen-code/pull/23374) perf(managed-agent): avoid duplicate warmRuntime and uncached confirm() on hot Turns · `12-31 03:35`
 
 <!--END_SECTION:activity-->
 
