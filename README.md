@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **741** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 726 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **738** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 723 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🟣 Merged PR [#23391](https://github.com/QwenLM/qwen-code/pull/23391) feat(serve): add Swarm warm context forking, fork\_reset, and gated KV-cache warming · `12-31 07:23`
-2. ✅ Closed issue [#22686](https://github.com/QwenLM/qwen-code/issues/22686) Main CI failed: Qwen Code CI — src/process-env-guard.test.ts \> … \> allows only… · `12-31 05:50`
-3. 🔀 Opened PR [#23392](https://github.com/QwenLM/qwen-code/pull/23392) fix: Make worker environment routing optional and fence lapsed runtime broker claims · `12-31 04:55`
-4. 🟣 Merged PR [#23375](https://github.com/QwenLM/qwen-code/pull/23375) feat(serve): optimize Swarm selective wake, agent DMs, and concurrent spawning · `12-31 04:07`
-5. 🟣 Merged PR [#23374](https://github.com/QwenLM/qwen-code/pull/23374) perf(managed-agent): avoid duplicate warmRuntime and uncached confirm() on hot Turns · `12-31 03:35`
+1. 📝 Opened issue [#23439](https://github.com/QwenLM/qwen-code/issues/23439) feat(web-shell): align Managed Agent session header and composer chrome with standard… · `12-31 13:35`
+2. 📝 Opened issue [#23434](https://github.com/QwenLM/qwen-code/issues/23434) perf(managed-agent): avoid uncached Worker environment POST /attest on every warm and… · `12-31 13:03`
+3. ✅ Closed issue [#23370](https://github.com/QwenLM/qwen-code/issues/23370) Swarm (Wave 3): Hybrid Swarm — Dynamic Workflows bridge, warm context forking, and… · `12-31 12:45`
+4. 🟣 Merged PR [#23404](https://github.com/QwenLM/qwen-code/pull/23404) feat(serve): add post-Swarm offline Dream consolidation to Git team memory · `12-31 12:45`
+5. ✅ Closed issue [#23417](https://github.com/QwenLM/qwen-code/issues/23417) Daily dependency CVE audit failed · `12-31 12:17`
 
 <!--END_SECTION:activity-->
 
