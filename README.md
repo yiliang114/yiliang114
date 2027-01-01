@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **750** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 735 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **740** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 725 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 9 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🔀 Opened PR [#23563](https://github.com/QwenLM/qwen-code/pull/23563) fix(cli): gate pre-init background composer and update cron interactive assertion · `01-01 06:09`
-2. 🔀 Opened PR [#23560](https://github.com/QwenLM/qwen-code/pull/23560) fix: Require harness capability for external shell imports and avoid stdin probes · `01-01 05:11`
-3. ✅ Closed issue [#20436](https://github.com/QwenLM/qwen-code/issues/20436) Web Shell Git diff preview shows another file’s patch for paths containing brackets · `01-01 01:33`
-4. 🟣 Merged PR [#23552](https://github.com/QwenLM/qwen-code/pull/23552) fix(core): match literal paths in Web Shell Git diff previews · `01-01 01:33`
-5. 🔀 Opened PR [#23553](https://github.com/QwenLM/qwen-code/pull/23553) fix(desktop): preserve Web Shell UI preferences across restarts · `01-01 01:00`
+1. ✅ Closed issue [#23600](https://github.com/QwenLM/qwen-code/issues/23600) Managed Agent: let a second session use an idle external Shell workspace without closing… · `01-01 13:48`
+2. 🟣 Merged PR [#23618](https://github.com/QwenLM/qwen-code/pull/23618) feat(managed-agent): allow individual release of idle Personal Worker Shell runtimes · `01-01 13:48`
+3. ✅ Closed issue [#23604](https://github.com/QwenLM/qwen-code/issues/23604) Web Shell: a Managed workspace without file browsing still offers @ Files and reports no… · `01-01 13:28`
+4. 🟣 Merged PR [#23613](https://github.com/QwenLM/qwen-code/pull/23613) fix(web-shell): align @ file mentions and external workspace badge with session… · `01-01 13:28`
+5. 🟣 Merged PR [#23614](https://github.com/QwenLM/qwen-code/pull/23614) fix(web-shell): keep empty paused queue and closing session states distinct · `01-01 13:25`
 
 <!--END_SECTION:activity-->
 
