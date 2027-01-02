@@ -8,13 +8,13 @@
 
 <!--START_SECTION:activity-->
 
-> 🟣 **762** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 745 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 11 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
+> 🟣 **747** PRs merged in the last 30 days — [qwen-code](https://github.com/QwenLM/qwen-code) 733 · [qwen-code-docs](https://github.com/QwenLM/qwen-code-docs) 8 · [qwen-code-action](https://github.com/QwenLM/qwen-code-action) 4 · +2 more
 
-1. 🟣 Merged PR [#23747](https://github.com/QwenLM/qwen-code/pull/23747) fix(serve): reject resuming sessions with active 1.x transcripts on 0.x ACP · `01-02 02:48`
-2. 🔀 Opened PR [#23752](https://github.com/QwenLM/qwen-code/pull/23752) feat(qwen): load legacy ~/.qwen/extensions via PluginManager · `01-02 01:28`
-3. 🔀 Opened PR [#23751](https://github.com/QwenLM/qwen-code/pull/23751) feat(qwen): warn on 0.x agent tool names and bare Edit/Read deny rules at serve startup · `01-02 01:19`
-4. 🔀 Opened PR [#23750](https://github.com/QwenLM/qwen-code/pull/23750) fix(qwen): intercept 0.x local management subcommands instead of sending them to the model · `01-02 01:15`
-5. 🔀 Opened PR [#23749](https://github.com/QwenLM/qwen-code/pull/23749) fix(qwen): map generationConfig.modalities.image to capabilities.vision · `01-02 01:13`
+1. ✅ Closed issue [#23390](https://github.com/QwenLM/qwen-code/issues/23390) Main CI failed: SDK Java — RuntimeBrokerHttpExecutorTest.closeRejectsRunningAndQueuedRequ… · `01-02 12:40`
+2. ✅ Closed issue [#23606](https://github.com/QwenLM/qwen-code/issues/23606) deflake: packages/serve/src/server/session-list-etag.live-overlay.test.ts › session-list… · `01-02 11:38`
+3. ✅ Closed issue [#23758](https://github.com/QwenLM/qwen-code/issues/23758) Main CI failed: SDK Java — HostedProcessCrashIT.processCrashesNeverReplayHostedToolsOnMyS… · `01-02 10:44`
+4. ✅ Closed issue [#23581](https://github.com/QwenLM/qwen-code/issues/23581) deflake: packages/serve/src/server/session-list-etag.live-overlay.test.ts › session-list… · `01-02 09:37`
+5. ✅ Closed issue [#23763](https://github.com/QwenLM/qwen-code/issues/23763) deflake: packages/web-shell/client/components/pr-panel/PrPanelView.retarget.test.tsx ›… · `01-02 07:03`
 
 <!--END_SECTION:activity-->
 
